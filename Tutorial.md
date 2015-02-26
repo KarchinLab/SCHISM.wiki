@@ -1,15 +1,25 @@
-# Running SCHISM
+## Running SCHISM
 
 You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. 
 
-The first mode that is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed below.
+The first mode that is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed below(link). 
+```
+runSchism analyze -c example.yaml
+```
+where the input configuration file `example.yaml` lists the parameter settings and analysis choices. 
 
-```
-runSchism analyze -c experiment.yaml
-```
 The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step. Please see the example under [advanced usage](Advanced-Usage) for more details.
 
-# Input Data
+## Input Data
+
+SCHISM analysis requires two input files. The first input is a tab-delimited file that assigns each somatic mutation to a mutation cluster, following the format:
+```
+sample format here
+```
+The second input file is dependent on choice of the computational tool to estimate mutation cellularity. If 
+
+
+
 
 
 
