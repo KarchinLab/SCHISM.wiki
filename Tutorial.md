@@ -17,13 +17,17 @@ SCHISM analysis requires two input files. The first input is a tab-delimited fil
 sample format here
 ```
 The second input file is dependent on choice of the computational tool to estimate mutation cellularity. If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples (pick a name for this scenario), the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similar to the following example.
-
-[say something about missing data here]
+```
+```
 On the other hand, if other computational tools were used to estimate the cellularity of somatic mutations, this input will be a tab-delimited list of the estimated value and standard error of cellularity for each somatic mutation in each tumor sample; e.g.
 
 ```
 
 ```
+
+## Configuration File
+
+
 
 
 
