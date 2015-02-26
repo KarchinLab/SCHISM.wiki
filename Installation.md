@@ -15,4 +15,8 @@ python -c "import SCHISM; print SCHISM.__version__"
 The above command should print out the SCHISM version you have installed.
 
 ### Dependencies
-
+* numpy >= 1.7.1
+* scipy >= 0.12.0
+* matplotlib >= 1.2.0
+* PyYAML >= 3.11
+* python-igraph >= 0.7.0
