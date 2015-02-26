@@ -14,6 +14,8 @@ python -c "import SCHISM; print SCHISM.__version__"
 ```
 The above command should print out the SCHISM version you have installed.
 
+[should we instruct them about copying the schism master script to the binaries directory?]
+
 ### Dependencies
 * numpy >= 1.7.1
 * scipy >= 0.12.0
