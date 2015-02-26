@@ -18,6 +18,7 @@ If you use SCHISM in your research, please cite:
 
 [to be substituted with journal url]
 ## Availability
+Stable releases of SCHISM are available from KarchinLab webpage at: http://karchinlab.org/apps/appSchism
 
 ## Support
 
