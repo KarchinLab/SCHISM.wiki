@@ -12,7 +12,7 @@ Next, an implementation of genetic algorithm (GA) based on a fitness function th
 * [Installation](Installation)
 * [Tutorial](Tutorial)
 * [Example Usage](Example-Usage)
-* Advanced Usage(Advanced-Usage)
+* [Advanced Usage](Advanced-Usage)
 
 ## Releases 
 
