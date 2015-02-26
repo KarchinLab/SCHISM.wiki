@@ -12,8 +12,12 @@ Next, an implementation of genetic algorithm (GA) based on a fitness function th
 
 ## Citation
 
+If you use SCHISM in your research, please cite:
+
+* Niknafs et al. SubClonal Hierarchy Inference from Somatic Mutations: automatic reconstruction of cancer evolutionary trees from multi-region next generation sequencing [http://biorxiv.org/content/early/2014/11/26/011833]
+
+[to be substituted with journal url]
 ## Availability
 
 ## Support
-
 
