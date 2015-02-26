@@ -8,8 +8,11 @@ Next, decompress the tar bundle and install SCHISM by making the call below from
 python setup.py install
 ```
 
-Once the installation finishes, you can check whether schism was successfully installed by 
-
+Once the installation finishes, you can confirm that schism was successfully installed by calling:
 ```
 python -c "import SCHISM; print SCHISM.__version__"
 ```
+The above command should print out the SCHISM version you have installed.
+
+### Dependencies
+
