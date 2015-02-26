@@ -9,11 +9,17 @@ runSchism analyze -c experiment.yaml
 ```
 The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step. Please see the example under [advanced usage](Advanced-Usage) for more details.
 
+# Input Data
 
 
 
 
-The analysis of input mutation data involves the following steps:
+
+If the user wishes to use SCHISM to estimate cellularity of somatic mutations from deep sequencing data, this step involves inference of cellularity by combining mutation read counts, tumor sample purity and copy number estimates. 
+
+
+# Analysis Steps
+The SCHISM analysis of input mutation data involves the following steps:
 
 1. Preparation of input data for the hypothesis test module
 2. Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
@@ -23,15 +29,3 @@ The analysis of input mutation data involves the following steps:
 6. Derivation and Visualization of the consensus tree
 
 
-
-
-If the user wishes to use SCHISM to estimate cellularity of somatic mutations from deep sequencing data, this step involves inference of cellularity by combining mutation read counts, tumor sample purity and copy number estimates. 
-
-
-The SCHISM requires two input data files, and an input configuration files. 
-
-
-
-
-
-Two operational modes are possible 
