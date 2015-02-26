@@ -2,7 +2,7 @@
 
 You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. 
 
-The first mode that is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed below(link). 
+The first mode that is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed under **Analysis Steps**. 
 ```
 runSchism analyze -c example.yaml
 ```
