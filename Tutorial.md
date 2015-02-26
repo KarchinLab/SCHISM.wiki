@@ -5,9 +5,12 @@ You can run SCHISM on your input data by making calls to `runSchism` master scri
 The first mode that is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed below.
 
 ```
-runSchism analyze -c schism.configuration.yaml
+runSchism analyze -c experiment.yaml
 ```
-The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step.
+The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step. Please see the example under [advanced usage](AdvancedUsage) for more details.
+
+
+
 
 
 The analysis of input mutation data involves the following steps:
