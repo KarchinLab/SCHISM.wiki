@@ -1,3 +1,4 @@
+# About
 
 SCHISM is a computational tool designed to infer subclonal hierarchy and the tumor evolution from somatic mutations. The inference process involves computational assessment of two fundamental properties of tumor evolution: lineage precedence rule and lineage divergence rule. 
 
@@ -5,6 +6,12 @@ First, SCHISM combines information about somatic mutation cellularity (aka mutat
 
 Next, an implementation of genetic algorithm (GA) based on a fitness function that incorporates considerations for both lineage precedence (CPOV) rule and lineage divergence rule explores the space of tree topologies and returns a prioritized list of candidate subclonal phylogenetic trees, most compatible with observed cellularity data. 
 
+# Releases 
 
+# Citation
+
+# Availability
+
+# Support
 
 
