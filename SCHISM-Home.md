@@ -6,6 +6,8 @@ First, SCHISM combines information about somatic mutation cellularity (aka mutat
 
 Next, an implementation of genetic algorithm (GA) based on a fitness function that incorporates considerations for both lineage precedence (CPOV) rule and lineage divergence rule explores the space of tree topologies and returns a prioritized list of candidate subclonal phylogenetic trees, most compatible with observed cellularity data. 
 
+
+
 ## Releases 
 
 * SCHISM-0.0.0 2014-02-26    Initial release, concurrent with manuscript publication
@@ -14,11 +16,11 @@ Next, an implementation of genetic algorithm (GA) based on a fitness function th
 
 If you use SCHISM in your research, please cite:
 
-* Niknafs et al. SubClonal Hierarchy Inference from Somatic Mutations: automatic reconstruction of cancer evolutionary trees from multi-region next generation sequencing [http://biorxiv.org/content/early/2014/11/26/011833]
+* Niknafs et al. SubClonal Hierarchy Inference from Somatic Mutations: automatic reconstruction of cancer evolutionary trees from multi-region next generation sequencing <http://biorxiv.org/content/early/2014/11/26/011833>
 
 [to be substituted with journal url]
 ## Availability
-Stable releases of SCHISM are available from KarchinLab webpage at: http://karchinlab.org/apps/appSchism
+Stable releases of SCHISM are available from KarchinLab webpage at <http://karchinlab.org/apps/appSchism>
 
 ## Support
 Please contact the package developer Noushin Niknafs (niknafs at jhu dot edu) with suggestions, questions or bug reports.
