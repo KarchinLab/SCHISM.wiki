@@ -12,8 +12,7 @@ The second mode intended for more advanced users allows making punctuated calls 
 
 ## Input Data
 
-SCHISM analysis requires two input files. The first input is a tab-delimited file that assigns each somatic mutation to a mutation cluster, following the format:
-<a name="cluster-input"></a>
+SCHISM analysis requires two input files. The first input is a tab-delimited file that assigns each somatic mutation to a mutation cluster<a name="cluster-input"></a>, following the format:
 ```
 mutationID    clusterID
      1              1
