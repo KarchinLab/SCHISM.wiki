@@ -48,8 +48,12 @@ The analysis configuration passes the user parameter settings and analysis choic
 #### Path specifications
 * `working_dir`: sets the schism working directory. All input and output paths will be relative to this directory.
 * `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited [file](Tutorial#cluster-input)
-* `mutation_raw_input`: relative path to a tab-delimited [file](Tutorial#mutation_raw_input) of mutation read counts and integer copy number values across samples 
-* ``
+* `mutation_raw_input`: relative path to a tab-delimited [file](Tutorial#mutation_raw_input) of mutation read counts and integer copy number values across tumor samples of a patient. This input is required when using SCHISM to estimate somatic mutation cellularity.
+* `mutation_cellularity_input`: relative path to a tab-delimited [file](Tutorial#mutation_cellularity_input) of mutation cellularity estimates and standard error across samples of a patient. This input is required when external tools are used to estimate somatic mutation cellularity.
+* `output_prefix`: SCHISM results will be stored in `working_dir` with names starting with `output_prefix`.
+
+#### Mutation Cellularity Estimation
+* `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to `schism`, the file indicated by `mutation_raw_input` will be used to estimate cellularities. Otherwise, SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
 
 
 
