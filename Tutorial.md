@@ -25,7 +25,7 @@ mutationID    clusterID
 ```
 The second input file is dependent on choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples (pick a name for this scenario), the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similar to the following example.
 ```
-sampleID    mutationID    referenceReads    alternateReads    copyNumber
+sampleID    mutationID    referenceReads    variantReads    copyNumber
   TUM           1              120                 93             2
   TUM           2              180                140             2
   MET           1              139                 64             1
