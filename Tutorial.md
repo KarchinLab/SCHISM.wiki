@@ -82,9 +82,18 @@ The analysis configuration passes the user parameter settings and analysis choic
 The SCHISM analysis of input mutation data involves the following steps:
 
 1. Preparation of input data for the hypothesis test module
-  * input: `mutation_raw_input` or `mutation_cellularity_input` and `mutation_to_cluster_assignment`
-  * output: `output_prefix.cluster.cellularity` and possibly `output_prefix.mutation.cellularity`
+  * input:  `mutation_to_cluster_assignment` and 
+     * `mutation_raw_input` if using SCHISM cellularity estimation 
+     * `mutation_cellularity_input` if using external cellularity estimates
+  * output: `output_prefix.cluster.cellularity` and 
+     * `output_prefix.mutation.cellularity` if using SCHISM cellularity estimation
 2. Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
+  * input:
+     * `output_prefix.cluster.cellularity` if `test_level` equals clusters 
+
+
+
+input:  or `output_prefix.mutation.cellularity` or 
 3. (optional) visualization of hypothesis test results
 4. Genetic Algorithm (GA) search to sample candidate tree topologies
 5. Merging the results from independent runs of the GA, and generating summary trace plots
