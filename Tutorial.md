@@ -118,5 +118,5 @@ The SCHISM analysis of input mutation data involves the following steps:
  * input:
    * `output_prefix.GA.trace`
  * output:
-   * `output_prefix.GA.consensusTree`
-   * `output_prefix.GA.consensusTree.pdf`
+  * `output_prefix.GA.consensusTree`
+  * `output_prefix.GA.consensusTree.pdf`
