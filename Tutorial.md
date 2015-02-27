@@ -23,7 +23,7 @@ mutationID    clusterID
      6              3
      7              4
 ```
-The second input file is dependent on choice of the computational tool to estimate mutation cellularity. If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples (pick a name for this scenario), the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similar to the following example.
+The second input file is dependent on choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples (pick a name for this scenario), the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similar to the following example.
 ```
 sampleID    mutationID    referenceReads    alternateReads    copyNumber
   TUM           1              120                 93             2
@@ -31,7 +31,7 @@ sampleID    mutationID    referenceReads    alternateReads    copyNumber
   MET           1              139                 64             1
   MET           2              132                 77             2
 ```
-On the other hand, if other computational tools were used to estimate the cellularity of somatic mutations, this input will be a tab-delimited list of the estimated value and standard error of cellularity for each somatic mutation in each tumor sample; e.g.
+<a name="mutation_cellularity_input"></a> On the other hand, if other computational tools were used to estimate the cellularity of somatic mutations, this input will be a tab-delimited list of the estimated value and standard error of cellularity for each somatic mutation in each tumor sample; e.g.
 
 ```
 sampleID    mutationID    cellularity    sd
@@ -48,7 +48,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 #### Path specifications
 * `working_dir`: sets the schism working directory. All input and output paths will be relative to this directory.
 * `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited [file](Tutorial#cluster-input)
-* ``
+* `mutation_raw_input`: relative path to a tab-delimited [file](Tutorial#mutation_raw_input) of mutation read counts and integer copy number values across samples 
 * ``
 
 
