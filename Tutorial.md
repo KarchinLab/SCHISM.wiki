@@ -67,14 +67,23 @@ The analysis configuration passes the user parameter settings and analysis choic
   * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis
   * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
 
-#### Genetic Algorithm
+#### Genetic Algorithm (GA)
 * `genetic_algorithm`:
  * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence. When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instruction available [here](Advanced-Usage)). 
+ * `generation_count`: integer, the number of generations to run in each GA instance.
+ * `generation_size`: integer, the number of tree topologies in each generation of GA.
+ * `random_object_fraction`: fractional value in [0,1], the proportion of tree topologies in each generation that are not descendant of topologies from previous generations, and are randomly generated
+ * `mutation_probability`: fractional value in [0,1], the probability with which the genetic algorithm mutation operator is applied when generating descendant topologies
+ * `crossover_probability`: fractional value in [0,1], the probability with which the genetic algorithm crossover operator is applied when generating descendant topologies
+ * `fitness_coefficient`: numeric value determining the log fold decrease in fitness of tree topologies corresponding to a unit increase in total cost.
+ * `verbose`: binary flag. A value of True will prompt SCHISM to print out stats after each generation of GA. 
 
 ## Analysis Steps
 The SCHISM analysis of input mutation data involves the following steps:
 
 1. Preparation of input data for the hypothesis test module
+  * input:
+  * output:
 2. Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
 3. (optional) visualization of hypothesis test results
 4. Genetic Algorithm (GA) search to sample candidate tree topologies
