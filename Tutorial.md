@@ -96,7 +96,7 @@ The SCHISM analysis of input mutation data involves the following steps:
      * `output_prefix.HT.pov` if `test_level` equals mutations
      * `output_prefix.HT.cpov`
      * `output_prefix.HT.pvalues` if `store_pvalues` is set to True
-3. (optional) visualization of hypothesis test results
+3. Visualization of hypothesis test results
  * input:
    * `output_prefix.HT.cpov`
  * output:
