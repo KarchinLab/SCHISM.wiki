@@ -90,6 +90,8 @@ The SCHISM analysis of input mutation data involves the following steps:
 2. Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
   * input:
      * `output_prefix.cluster.cellularity` if `test_level` equals clusters 
+     * `output_prefix.mutation.cellularity` if `test_level` equals mutations and using SCHISM for cellularity estimation
+     * `mutation_cellularity_input` if `test_level` equals mutations and using external tools for cellularity estimation
 
 
 
