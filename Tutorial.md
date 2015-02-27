@@ -103,20 +103,20 @@ The SCHISM analysis of input mutation data involves the following steps:
    * `output_prefix.HT.cpov.pdf`
 4. Genetic Algorithm (GA) search to sample candidate tree topologies
  * input: 
-   * `output_prefix.HT.cpov`
-   * `output_prefix.cluster.cellularity`
+     * `output_prefix.HT.cpov`
+     * `output_prefix.cluster.cellularity`
  * output:
-   * `output_prefix.GA.r{instanceID}.trace`
+     * `output_prefix.GA.r{instanceID}.trace`
 5. Merging the results from independent runs of the GA, and generating summary trace plots
  * input:
-   * `output_prefix.GA.r{instanceID}.trace`
+     * `output_prefix.GA.r{instanceID}.trace`
  * output:
-   * `output_prefix.GA.trace`
-   * `output_prefix.GA.fitnessTrace.pdf`
-   * `output_prefix.GA.topTreeCount.pdf`
+     * `output_prefix.GA.trace`
+     * `output_prefix.GA.fitnessTrace.pdf`
+     * `output_prefix.GA.topTreeCount.pdf`
 6. Derivation and Visualization of the consensus tree
  * input:
-   * `output_prefix.GA.trace`
+     * `output_prefix.GA.trace`
  * output:
-  * `output_prefix.GA.consensusTree`
-  * `output_prefix.GA.consensusTree.pdf`
+     * `output_prefix.GA.consensusTree`
+     * `output_prefix.GA.consensusTree.pdf`
