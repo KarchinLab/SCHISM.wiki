@@ -53,9 +53,23 @@ The analysis configuration passes the user parameter settings and analysis choic
 * `output_prefix`: SCHISM results will be stored in `working_dir` with names starting with `output_prefix`.
 
 #### Mutation Cellularity Estimation
-* `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to `schism`, the file indicated by `mutation_raw_input` will be used to estimate cellularities. Otherwise, SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
+* `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to "schism", the file indicated by `mutation_raw_input` will be used to estimate cellularities. Otherwise, SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
 
+* `cellularity estimator`: relevant where SCHISM is used for cellularity estimation.
+  *  `coverage_threshold`: integer value indicating the minimum coverage depth required to estimate cellularity. mutations with coverage below this will be assigned missing cellularity value.
+*  `tumor_sample_purity`: relevant where SCHISM is used for cellularity estimation.
+  * each item under this subsection will be a sampleID followed by its estimated purity level
+    e.g. (TUM: 0.8)
 
+#### Hypothesis Test
+* `hypothesis_test`:
+  * `test_level`: "mutations" or "clusters". Choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (link here). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix.
+  * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis
+  * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
+
+#### Genetic Algorithm
+* `genetic_algorithm`:
+ * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence. When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instruction available [here](Advanced-Usage)). 
 
 ## Analysis Steps
 The SCHISM analysis of input mutation data involves the following steps:
