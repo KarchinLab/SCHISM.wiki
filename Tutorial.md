@@ -92,11 +92,20 @@ The SCHISM analysis of input mutation data involves the following steps:
      * `output_prefix.cluster.cellularity` if `test_level` equals clusters 
      * `output_prefix.mutation.cellularity` if `test_level` equals mutations and using SCHISM for cellularity estimation
      * `mutation_cellularity_input` if `test_level` equals mutations and using external tools for cellularity estimation
-
-
-
-input:  or `output_prefix.mutation.cellularity` or 
+ * output:
+     * `output_prefix.HT.pov` if `test_level` equals mutations
+     * `output_prefix.HT.cpov`
+     * `output_prefix.HT.pvalues` if `store_pvalues` is set to True
 3. (optional) visualization of hypothesis test results
+ * input:
+   * `output_prefix.HT.cpov`
+ * output:
+   * `output_prefix.HT.cpov.pdf`
 4. Genetic Algorithm (GA) search to sample candidate tree topologies
+ * input: 
+   * `output_prefix.HT.cpov`
+   * `output_prefix.cluster.cellularity`
+ * output:
+   * `output_prefix.GA.r{instanceID}.trace`
 5. Merging the results from independent runs of the GA, and generating summary trace plots
 6. Derivation and Visualization of the consensus tree
