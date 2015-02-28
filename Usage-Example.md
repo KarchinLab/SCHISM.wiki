@@ -48,7 +48,7 @@ Please note that a single cellularity value for each cluster is available in thi
 1. The SCHISM analysis begins by calling `runSchism` script with `prepare_for_hypothesis_test` argument, this steps prepares the input to `hypothesis_test step`. 
 
    ```
-   q
+   runSchism prepare_hypothesis_test -c E2.conf
    ```
 2. 
 ```
