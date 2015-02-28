@@ -1,4 +1,6 @@
-You can find an example usage of `runSchism` master script in sequential mode below. The input data for this example were generated from a simulated subclonal phylogenetic tree which 7 mutations clusters. Cellularity values were generated for three simulated samples. 
+## Sequential Mode
+
+The following example demonstrates the usage of `runSchism` master script in sequential mode. The input data for this example were generated from a simulated subclonal phylogenetic tree which 7 mutations clusters. Cellularity values were generated for three simulated samples. 
 
 In this simulated example, we make the assumption that all somatic mutations are assumed to have a coverage depth of 500X and the simulated tumor samples have purity of 50% (50% normal cell contamination is present). The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in three simulated biopsy samples S1-3.
 <Image1>
@@ -7,7 +9,7 @@ The data corresponding to this example can be found in SCHISM package at `data/e
 ```
 runSchsim analyze -c E1.conf
 ```
-The SCHISM analysis proceeds as follows. 
+The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.conf`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
 
 First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` file is listed below:
 ```
@@ -20,6 +22,18 @@ In this example, 10 independent runs of genetic algorithm (GA), each with xxx ge
 After completion of all runs, the trace files from independent runs are combined to generate `E1.ga_summary.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
 <Image3>
 <Image4>
-Finally, the 
+
+Finally from the overall GA trace file `E1.ga_summary.trace`, the consensus tree of all tree topologies sharing the maximum fitness value sampled is generated, and visualized.
+```
+consensus tree here
+```
+<Image5>
+The consensus tree file shown here lists the union of directed edges present across all maximum fitness trees, along with the fraction of maximum fitness trees sharing each edge.
+
+## Step-Through Mode
+
+This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. 
+
+In this simulated example, we assume that cellularity values of 15 mutation clusters across seven biopsy samples are available. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7.
 
 
