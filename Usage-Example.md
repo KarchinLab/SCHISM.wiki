@@ -45,12 +45,12 @@ E2.mutation-to-cluster.tsv
 ```
 Please note that a single cellularity value for each cluster is available in this example, and thus there is a one-to-one mapping between entries in the two files above. 
 
-1. The SCHISM analysis begins by calling `runSchism` script with `prepare_for_hypothesis_test` argument, this steps prepares the input to `hypothesis_test step`. 
+1. The analysis begins by preparing the input `E2.cluster.cellularity` for the SCHISM hypothesis test :+1: 
 
    ```
    runSchism prepare_hypothesis_test -c E2.conf
    ```
-2. 
+2. The hypothesis can be performed by:
 ```
 runSchsim analyze -c E1.conf
 ```
