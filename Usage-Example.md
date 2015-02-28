@@ -51,13 +51,17 @@ Please note that a single cellularity value for each cluster is available in thi
    runSchism prepare_hypothesis_test -c E2.conf
    ```
 2. The hypothesis can be performed by:
+
    ```
    runSchsim hypothesis_test -c E2.conf
    ```
+
    This steps generate the CPOV output `E2.HT.cpov` and a corresponding heatmap `E2.HT.cpov.pdf`. Each line in the tab-delimited file `E2.HT.cpov` is formatted as:
+
    ```
    mutID1    mutID2    cost
    ```
+
    where the cost determines the topology cost assessed by the genetic algorithm, associated with an arrangement where `mutID1` is ancestral to `mutID2` in a given phylogenetic tree. While the contents of this file by default reflect the outcome of SCHISM hypothesis test, the cost values can be modulated using additional knowledge of tumor biology (e.g. synthetic lethal interactions) when available to inform prioritization of tree topologies.
 
 
