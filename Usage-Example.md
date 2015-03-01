@@ -13,8 +13,12 @@ The SCHISM analysis proceeds as follows. As indicated in the configuration file 
 
 First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` file is listed below:
 ```
+sampleID        mutationID      cellularity     sd
+  S1                0             1.0000      0.0789
+  S1                1             0.9520      0.0762
+  S1                2             1.0000      0.0790
+  S1                3             1.0000      0.0785
 ```
-[a description of columns here]
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`.
 <Image2>
 In this example, 10 independent runs of genetic algorithm (GA), each with xxx generations and xxx tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.r{runID}.ga_summary.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.r1.ga_summary.trace`
@@ -48,7 +52,7 @@ Please note that a single cellularity value for each cluster is available in thi
 1. The analysis begins by preparing the input `E2.cluster.cellularity` for the SCHISM hypothesis test : 
 
    ```
-   runSchism prepare_hypothesis_test -c E2.conf
+   runSchism prepare_for_hypothesis_test -c E2.conf
    ```
 2. The hypothesis can be performed by:
 
