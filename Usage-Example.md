@@ -27,10 +27,10 @@ In this example, 10 independent runs of genetic algorithm (GA), each with xxx ge
 # generation count = 30
 #
 generation.index  generationHighestFitness generationMedianFitness populationHighestFitness        populationMedianFitness
-1       2.69758918958e-06       3.81435087884e-21       2.69758918958e-06       3.81435087884e-21
-2       0.00117146520699        3.3892222638e-07        0.00117146520699        3.77921423837e-15
-3       0.0921533311568 1.16801944551e-05       0.0921533311568 1.36287432818e-12
-4       0.0921533311568 0.000731432433457       0.0921533311568 1.0871799616e-08
+1                    2.69758918958e-06       3.81435087884e-21       2.69758918958e-06       3.81435087884e-21
+2                     0.00117146520699       3.3892222638e-07        0.00117146520699        3.77921423837e-15
+3                     0.0921533311568        1.16801944551e-05       0.0921533311568         1.36287432818e-12
+4                     0.0921533311568        0.000731432433457       0.0921533311568         1.0871799616e-08
 
 ```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.ga_summary.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
