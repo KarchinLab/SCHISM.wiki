@@ -62,8 +62,14 @@ This operational mode for `runSchism` script is intended for more advanced user 
 
 In this simulated example, we assume that cellularity values of 15 mutation clusters across seven biopsy samples are available. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7. The data corresponding to this example can be found in SCHISM package at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
 
+
 ```
-# E2.clusterEstimates.tsv 
+# sampleID      mutationID      cellularity     sd
+s1      0       1       0.05
+s1      1       0.6     0.05
+s1      2       0.35    0.05
+s1      3       0       0.05
+s1      4       0       0.05 
 ```
 
 ```
