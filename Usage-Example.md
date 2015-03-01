@@ -64,16 +64,24 @@ In this simulated example, we assume that cellularity values of 15 mutation clus
 
 
 ```
+# E2.clusterEstimates.tsv
 # sampleID      mutationID      cellularity     sd
 s1      0       1       0.05
 s1      1       0.6     0.05
 s1      2       0.35    0.05
 s1      3       0       0.05
 s1      4       0       0.05 
+...
 ```
 
 ```
-E2.mutation-to-cluster.tsv
+# E2.mutation-to-cluster.tsv
+# mutationID clusterID
+0       0
+1       1
+2       2
+3       3
+4       4
 ```
 Please note that a single cellularity value for each cluster is available in this example, and thus there is a one-to-one mapping between entries in the two files above. Also, since no vote aggregation among members of a mutation cluster is necessary, the `test_level` parameter in hypothesis test block from the configuration file is set to `clusters`.
 
