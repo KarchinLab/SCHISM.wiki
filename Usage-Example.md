@@ -31,13 +31,11 @@ generation.index  generationHighestFitness generationMedianFitness populationHig
 2                     0.00117146520699       3.3892222638e-07        0.00117146520699        3.77921423837e-15
 3                     0.0921533311568        1.16801944551e-05       0.0921533311568         1.36287432818e-12
 4                     0.0921533311568        0.000731432433457       0.0921533311568         1.0871799616e-08
-...
 ############################################################
 Topology          MassCost   TopologyCost    Cost    Fitness appearances(generationID:count)
 ((2,3,4)1,(6)5)0    0.0           0.0        0.0       1.0     20:1,25:1,26:1,27:1,13:1,14:1,29:1
 ((3,4)1,2,(6)5)0  0.0039          0.0       0.0039   0.980688895189  11:1,12:1,14:2,15:2,16:4,17:2,18:6,19:3,...
 ((2,3)1,((4)6)5)0   0.0         0.0256      0.0256   0.879853379145  24:1,25:1,10:1,21:1,15:1
-...
 ```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
 <Image3>
@@ -71,7 +69,6 @@ In this simulated example, we assume that cellularity values of 15 mutation clus
     s1              2               0.35       0.05
     s1              3                0         0.05
     s1              4                0         0.05 
-...
 ```
 
 ```
