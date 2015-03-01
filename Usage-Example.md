@@ -60,7 +60,9 @@ The consensus tree file shown here lists the union of directed edges present acr
 ## Step-Through Mode
 
 This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. 
-
+<p align="center">
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image6.png| height = 500px]]  
+</p>
 In this simulated example, we assume that cellularity values of 15 mutation clusters across seven biopsy samples are available. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7. The data corresponding to this example can be found in SCHISM package at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
 
 
