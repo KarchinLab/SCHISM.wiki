@@ -20,7 +20,7 @@ sampleID        mutationID      cellularity     sd
   S1                3             1.0000      0.0785
 ```
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`.
-
+![](http://karchinlab.org/~nniknafs/SCHISM-bundle/Image2.png)
 In this example, 10 independent runs of genetic algorithm (GA), each with 30 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
 
 ```
@@ -38,9 +38,8 @@ Topology          MassCost   TopologyCost    Cost    Fitness appearances(generat
 ((2,3)1,((4)6)5)0   0.0         0.0256      0.0256   0.879853379145  24:1,25:1,10:1,21:1,15:1
 ```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
-<Image3>
-<Image4>
-
+![](http://karchinlab.org/~nniknafs/SCHISM-bundle/Image3.png)
+![](http://karchinlab.org/~nniknafs/SCHISM-bundle/Image4.png)
 Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all tree topologies sharing the maximum fitness value sampled is generated, and visualized.
 ```
 #parent child   frequency   label
@@ -51,7 +50,7 @@ Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all 
 1         4        1.0       1/1
 5         6        1.0       1/1
 ```
-<Image5>
+![](http://karchinlab.org/~nniknafs/SCHISM-bundle/Image5.png)
 The consensus tree file shown here lists the union of directed edges present across all maximum fitness trees, along with the fraction of maximum fitness trees sharing each edge.
 
 ## Step-Through Mode
