@@ -45,7 +45,13 @@ After completion of all runs, the trace files from independent runs are combined
 
 Finally from the overall GA trace file `E1.ga_summary.trace`, the consensus tree of all tree topologies sharing the maximum fitness value sampled is generated, and visualized.
 ```
-consensus tree here
+#parent child   frequency   label
+0         1        1.0       1/1
+0         5        1.0       1/1
+1         2        1.0       1/1
+1         3        1.0       1/1
+1         4        1.0       1/1
+5         6        1.0       1/1
 ```
 <Image5>
 The consensus tree file shown here lists the union of directed edges present across all maximum fitness trees, along with the fraction of maximum fitness trees sharing each edge.
