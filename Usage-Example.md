@@ -21,8 +21,18 @@ sampleID        mutationID      cellularity     sd
 ```
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`.
 <Image2>
-In this example, 10 independent runs of genetic algorithm (GA), each with xxx generations and xxx tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.r{runID}.ga_summary.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.r1.ga_summary.trace`
+In this example, 10 independent runs of genetic algorithm (GA), each with xxx generations and xxx tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.r{runID}.ga_summary.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.r1.ga_summary.trace`.
 
+```
+# generation count = 30
+#
+generation.index  generationHighestFitness generationMedianFitness populationHighestFitness        populationMedianFitness
+1       2.69758918958e-06       3.81435087884e-21       2.69758918958e-06       3.81435087884e-21
+2       0.00117146520699        3.3892222638e-07        0.00117146520699        3.77921423837e-15
+3       0.0921533311568 1.16801944551e-05       0.0921533311568 1.36287432818e-12
+4       0.0921533311568 0.000731432433457       0.0921533311568 1.0871799616e-08
+
+```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.ga_summary.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
 <Image3>
 <Image4>
