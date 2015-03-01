@@ -53,7 +53,7 @@ Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all 
 5         6        1.0       1/1
 ```
 <p align="center">
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image5.png| height = 300px]]  
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image5.png| height = 400px]]  
 </p>
 The consensus tree file shown here lists the union of directed edges present across all maximum fitness trees, along with the fraction of maximum fitness trees sharing each edge.
 
