@@ -29,18 +29,22 @@ In cases where the hypothesis test level is set to `mutations`, the heatmap will
 In this example, 10 independent runs of genetic algorithm (GA), each with 30 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
 
 ```
-# generation count = 30
+
+# generation count = 50
 #
-generation.index  generationHighestFitness generationMedianFitness populationHighestFitness populationMedianFitness
-1                    2.69758918958e-06       3.81435087884e-21       2.69758918958e-06       3.81435087884e-21
-2                     0.00117146520699       3.3892222638e-07        0.00117146520699        3.77921423837e-15
-3                     0.0921533311568        1.16801944551e-05       0.0921533311568         1.36287432818e-12
-4                     0.0921533311568        0.000731432433457       0.0921533311568         1.0871799616e-08
+generation.index generationHighestFitness generationMedianFitness populationHighestFitness populationMedianFitness
+1                    0.109231761209           1.18467384206e-19       0.109231761209          1.18467384206e-19
+2                    0.158658688063           7.3699118827e-05        0.158658688063          1.77142641538e-16
+3                    0.605752734898           9.88610682911e-05       0.605752734898          1.91820649258e-10
+4                    0.605752734898           3.5195998274e-06        0.605752734898          7.18622334576e-09
+5                    0.605752734898           0.000511707589828       0.605752734898          4.23588236797e-08
 ############################################################
-Topology          MassCost   TopologyCost    Cost    Fitness appearances(generationID:count)
-((2,3,4)1,(6)5)0    0.0           0.0        0.0       1.0     20:1,25:1,26:1,27:1,13:1,14:1,29:1
-((3,4)1,2,(6)5)0  0.0039          0.0       0.0039   0.980688895189  11:1,12:1,14:2,15:2,16:4,17:2,18:6,19:3,...
-((2,3)1,((4)6)5)0   0.0         0.0256      0.0256   0.879853379145  24:1,25:1,10:1,21:1,15:1
+Topology            MassCost TopologyCost  Cost   Fitness appearances(generationID:count)
+((2,3,4)1,(6)5)0       0.0      0.0         0.0     1.0     31:1,43:2,45:1,38:1,47:3
+((3,4)1,2,(6)5)0      0.0039    0.0       0.0039   0.9806  13:1,16:1,17:1,...
+((2,3)1,((4)6)5)0      0.0     0.0256     0.0256  0.87985  12:1,15:1,16:1,17:1,...
+((3)1,2,((4)6)5)0     0.0039   0.0256     0.0295  0.86286  14:1,15:2,16:4,17:4,...
+((3,4)1,(2,6)5)0      0.0746    0.0       0.0746  0.68847  12:1,17:1,18:2,19:1,...
 ```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
 ![](http://karchinlab.org/~nniknafs/SCHISM-bundle/Image3.png)
