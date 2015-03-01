@@ -120,7 +120,7 @@ Please note that a single cellularity value for each cluster is available in thi
    ```
 
 <p align="center">
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image7.png| height = 400px]]  
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image7-.png| height = 400px]]  
 </p>
 
 In the binary heatmap above, the white and blue squares represent rejection of the null hypothesis and lack thereof respectively.
