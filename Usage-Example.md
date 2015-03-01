@@ -20,7 +20,10 @@ sampleID        mutationID      cellularity     sd
   S1                3             1.0000      0.0785
 ```
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`.
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image2.png| height = 500px]]
+<p align="center">
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image2.png| height = 500px]]  
+<img />
+</p>
 
 In this example, 10 independent runs of genetic algorithm (GA), each with 30 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
 
