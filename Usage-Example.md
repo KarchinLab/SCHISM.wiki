@@ -21,7 +21,7 @@ sampleID        mutationID      cellularity     sd
 ```
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`. 
 
-In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, `output_prefix.HT.cpov.pdf` will be a binary heatmap where white squares and blue squares represent rejection and lack thereof respectively.
+In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, the resulting `output_prefix.HT.cpov.pdf` will be a binary heatmap where white and blue squares represent rejection of the null hypothesis and lack thereof respectively.
 <p align="center">
 [[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image2.png| height = 400px]]  
 </p>
@@ -116,6 +116,7 @@ Please note that a single cellularity value for each cluster is available in thi
    <p align="center">
    [[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image7.png| height = 400px]]  
    </p>
+In the binary heatmap above, the white and blue squares represent rejection of the null hypothesis and lack thereof respectively.
 4. The independent runs of the GA can be performed in sequence or in parallel. The serial mode which is most convenient for most users, and can efficiently handle trees with relatively few nodes (<9) can be initiated by: 
    ```
    runSchism run_ga --config E2.conf --mode serial
