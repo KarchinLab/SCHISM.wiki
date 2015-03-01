@@ -111,9 +111,9 @@ Please note that a single cellularity value for each cluster is available in thi
    ```
    runSchism plot_cpov -c E2.conf
    ```
-<p align="center">
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image6.png| height = 400px]]  
-</p>
+   <p align="center">
+   [[http://karchinlab.org/~nniknafs/SCHISM-bundle/Image7.png| height = 400px]]  
+   </p>
 4. The independent runs of the GA can be performed in sequence or in parallel. The serial mode which is most convenient for most users, and can efficiently handle trees with relatively few nodes (<9) can be initiated by: 
    ```
    runSchism run_ga --config E2.conf --mode serial
