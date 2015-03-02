@@ -24,7 +24,7 @@ Next, SCHISM hypothesis will be applied to each pair of mutations and the p-valu
 
 In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, the resulting `output_prefix.HT.cpov.pdf` will be a binary heatmap where white and blue squares represent rejection of the null hypothesis and lack thereof respectively.
 <p align="center">
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image2.png| height = 400px]]  
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image10.png| height = 400px]]  
 </p>
 In this example, 10 independent runs of genetic algorithm (GA), each with 50 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
 
@@ -67,9 +67,11 @@ The consensus tree file shown here lists the union of directed edges present acr
 ## Step-Through Mode
 
 This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. 
+
 <p align="center">
-[[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image6.png| height = 400px]]  
+[[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image10.png| height = 400px]]  
 </p>
+
 In this simulated example, we assume that cellularity values of 15 mutation clusters across seven biopsy samples are available. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7. The data corresponding to this example can be found in SCHISM package at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
 
 
