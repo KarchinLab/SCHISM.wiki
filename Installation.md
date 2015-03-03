@@ -5,6 +5,8 @@ You can download the installation bundle corresponding to the most recent stable
 Next, decompress the tar bundle and install SCHISM by making the call below from your system's command line.
 
 ```
+tar zxvf SCHISM-0.0.0.tar.gz
+cd SCHISM-0.0.0
 python setup.py install
 ```
 
