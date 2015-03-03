@@ -12,9 +12,9 @@ In this simulated example, we make the assumption that all somatic mutations are
 </p>
 The data corresponding to this example can be found in SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it run all SCHISM analysis steps in order, by calling:
 ```
-runSchsim analyze -c E1.conf
+runSchsim analyze --config E1.yaml
 ```
-The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.conf`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
+The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.yaml`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
 
 First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` file is listed below:
 ```
@@ -50,7 +50,7 @@ Topology            MassCost TopologyCost  Cost   Fitness appearances(generation
 ((3)1,2,((4)6)5)0     0.0039   0.0256     0.0295  0.86286  14:1,15:2,16:4,17:4,...
 ((3,4)1,(2,6)5)0      0.0746    0.0       0.0746  0.68847  12:1,17:1,18:2,19:1,...
 ```
-After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which can is the contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
+After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which  contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
 ![](http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image3.png)
 ![](http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image4.png)
 Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all tree topologies sharing the maximum fitness value sampled is generated, and visualized.
@@ -70,18 +70,17 @@ The consensus tree file shown here lists the union of directed edges present acr
 
 ## Step-Through Mode
 
-This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. 
+This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7.
 
 <p align="center">
 [[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image6.png| height = 400px]]  
 </p>
 
-In this simulated example, we assume that cellularity values of 15 mutation clusters across seven biopsy samples are available. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7. The data corresponding to this example can be found in SCHISM package at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
-
+The data corresponding to this example can be found in SCHISM bundle at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
 
 ```
 # E2.clusterEstimates.tsv
-# sampleID      mutationID      cellularity     sd
+sampleID      mutationID      cellularity     sd
     s1              0                1         0.05
     s1              1               0.6        0.05
     s1              2               0.35       0.05
@@ -91,7 +90,7 @@ In this simulated example, we assume that cellularity values of 15 mutation clus
 
 ```
 # E2.mutation-to-cluster.tsv
-# mutationID clusterID
+mutationID clusterID
       0         0
       1         1
       2         2
@@ -103,12 +102,12 @@ Please note that a single cellularity value for each cluster is available in thi
 1. The analysis begins by preparing the input `E2.cluster.cellularity` for the SCHISM hypothesis test : 
 
    ```
-   runSchism prepare_for_hypothesis_test -c E2.conf
+   runSchism prepare_for_hypothesis_test -c E2.yaml
    ```
 2. The hypothesis can be performed by:
 
    ```
-   runSchsim hypothesis_test -c E2.conf
+   runSchsim hypothesis_test -c E2.yaml
    ```
 
    This steps generate the CPOV output `E2.HT.cpov`. Each line in the tab-delimited file `E2.HT.cpov` is formatted as:
@@ -117,12 +116,12 @@ Please note that a single cellularity value for each cluster is available in thi
    <mutationID1>    <mutationID2>    <cost>
    ```
 
-   where the cost determines the topology cost assessed by the genetic algorithm (GA), associated with an arrangement where `mutationID1` is ancestral to `mutationID2` in a given phylogenetic tree. While the contents of this file by default reflect the outcome of SCHISM hypothesis test, the cost values can be modulated using additional knowledge of tumor biology (e.g. synthetic lethal interactions) when available to inform prioritization of tree topologies.
+   where the cost determines the topology cost assessed by the genetic algorithm (GA), associated with an arrangement where `mutationID1` is ancestral to `mutationID2` in a given phylogenetic tree; i.e. `mutationID1` is in the same lineage as and precedes `mutationID2`. While the contents of this file by default reflect the outcome of SCHISM hypothesis test, the cost values can be modulated using additional knowledge of tumor biology (e.g. synthetic lethal interactions) when available to inform prioritization of tree topologies.
 
 3. (optional) A heatmap of the hypothesis test results stored in `E2.HT.cpov` can be generated by:
 
    ```
-   runSchism plot_cpov -c E2.conf
+   runSchism plot_cpov -c E2.yaml
    ```
 
 <p align="center">
@@ -130,19 +129,19 @@ Please note that a single cellularity value for each cluster is available in thi
 </p>
 
 In the binary heatmap above, the white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
-4. The independent runs of the GA can be performed in sequence or in parallel. The serial mode which is most convenient for most users, and can efficiently handle trees with relatively few nodes (<9) can be initiated by: 
+4. The independent runs of the GA can be performed in sequence or parallel. The serial mode which is most convenient for most users, and can efficiently handle trees with relatively few nodes (<9) can be initiated by: 
    ```
-   runSchism run_ga --config E2.conf --mode serial
+   runSchism run_ga --config E2.yaml --mode serial
    ```
    Advanced users working with complex tree topologies with large node count (>= 10) can initiate independent runs of the GA in parallel by making distinct calls from a compute cluster using a syntax similar to:
    ```
-   runSchism run_ga --config E2.conf --mode parallel --runID 1
+   runSchism run_ga --config E2.yaml --mode parallel --runID 1
    ```
    The `runID` flag will be used to assign a numeric ID (ranging from 1 to `instance_count` parameter from the configuration file) to each run of the genetic algorithm. 
 
 5. Once all the independent GA runs have completed, their results can be aggregated to generate summary trace tables and plots:
    ```
-   runSchism summarize_ga_results -c E2.conf
+   runSchism summarize_ga_results -c E2.yaml
    ```
 <p align="center">
 [[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image8.png| height = 400px]]  
@@ -154,7 +153,7 @@ In the binary heatmap above, the white and purple squares represent rejection of
 6. The consensus of the maximum fitness trees sampled across all runs of GA, along with a graphical representation can be generated by:
 
    ```
-   runSchism consensus_tree -c E2.conf
+   runSchism consensus_tree -c E2.yaml
    ```
 <p align="center">
 [[http://karchinlab.org/~nniknafs/SCHISM-bundle/github-wiki/Image10.png| height = 400px]]  
