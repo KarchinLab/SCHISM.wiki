@@ -14,7 +14,7 @@ runSchism analyze -c experiment.yaml
 ```
 where the input configuration file `experiment.yaml` contains the parameter settings and analysis choices. 
 
-The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). Please see the example under [advanced usage](Advanced-Usage) for more details.
+The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see the example under [Usage-Example](Usage-Example) for more details.
 
 ## Input Data
 
