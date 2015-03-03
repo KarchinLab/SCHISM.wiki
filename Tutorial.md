@@ -1,8 +1,14 @@
 ## Running SCHISM
 
-You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. 
+You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. The script `runSchism` should be available on your system's python path if the installation of SCHISM completed successfully. You can verify this by running:
 
-The first operational mode which is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed [below](Tutorial#analysis-steps) (Sequential Mode). 
+```
+chmod u+x runSchism
+runSchism --help
+```
+The above command should print out the help message.
+
+The first operational mode of `runSchism` which is appropriate for most users will take the input data sequentially through all the steps involved in SCHISM analysis listed [below](Tutorial#analysis-steps) (Sequential Mode). 
 ```
 runSchism analyze -c experiment.yaml
 ```
