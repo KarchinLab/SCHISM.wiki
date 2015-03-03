@@ -1,6 +1,6 @@
-The input files for the usage examples on this page are available at:
-* Example 1: Sequential Mode
-* Example 2: Step-Through Mode
+The input files for the usage examples on this page are distributed with SCHISM package bundle, and are available under `data` directory. Corresponding output files are available at:
+* Example 1: Sequential Mode [add output link here]
+* Example 2: Step-Through Mode [add output link here]
 
 ## Sequential Mode
 
