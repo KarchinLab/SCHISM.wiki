@@ -14,7 +14,7 @@ runSchism analyze -c experiment.yaml
 ```
 where the input configuration file `experiment.yaml` contains the parameter settings and analysis choices. 
 
-The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see the example under [usage example](Usage-Example#step-thru-mode) for more details.
+The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see  [usage examples](Usage-Example#step-thru-mode) for more details.
 
 ## Input Data
 
@@ -29,7 +29,7 @@ mutationID    clusterID
      6              3
      7              4
 ```
-The second input file is dependent on choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples (pick a name for this scenario), the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similar to the following example.
+The second input file is determined by the choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples, the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similarly to the following example.
 ```
 sampleID    mutationID    referenceReads    variantReads    copyNumber
   TUM           1              120                 93             2
@@ -46,7 +46,7 @@ sampleID    mutationID    cellularity    sd
   MET           1            0.525      0.054
   MET           2            0.982      0.089
 ```
-[please run the numbers above once more]
+
 ## Configuration File
 
 The analysis configuration passes the user parameter settings and analysis choices to `runSchism` master script. The information listed in this configuration file can be divided into 4 distinct blocks. 
@@ -62,7 +62,8 @@ The analysis configuration passes the user parameter settings and analysis choic
 * `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to "schism", the file indicated by `mutation_raw_input` will be used to estimate cellularities. Otherwise, SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
 
 * `cellularity estimator`: relevant where SCHISM is used for cellularity estimation.
-  *  `coverage_threshold`: integer value indicating the minimum coverage depth required to estimate cellularity. mutations with coverage below this will be assigned missing cellularity value.
+  *  `coverage_threshold`: integer value indicating the minimum coverage depth required to estimate cellularity. Mutations with coverage below this will be assigned missing cellularity value.
+  *  `absent_mode`: integer value in [0,1]. Determines cellularity value and error assigned to mutations with 0 variantRead count. A value of 1 results in such mutations being assigned default values of 0 for cellularity and 0.05 for standard error. A value of 0 results in addition of 1 pseudo-count to reference and variant read counts.
 *  `tumor_sample_purity`: relevant where SCHISM is used for cellularity estimation.
   * each item under this subsection will be a sampleID followed by its estimated purity level
     e.g. (TUM: 0.8)
