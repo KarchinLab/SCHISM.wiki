@@ -63,20 +63,20 @@ The analysis configuration passes the user parameter settings and analysis choic
 
 * `cellularity estimator`: relevant where SCHISM is used for cellularity estimation.
   *  `coverage_threshold`: integer value indicating the minimum coverage depth required to estimate cellularity. Mutations with coverage below this will be assigned missing cellularity value.
-  *  `absent_mode`: integer value in [0,1]. Determines cellularity value and error assigned to mutations with 0 variantRead count. A value of 1 results in such mutations being assigned default values of 0 for cellularity and 0.05 for standard error. A value of 0 results in addition of 1 pseudo-count to reference and variant read counts.
+  *  `absent_mode`: integer value in [0,1]. Determines cellularity value and standard error assigned to mutations with 0 variantRead count. A value of 1 results in such mutations being assigned default values of 0 for cellularity and 0.05 for standard error. A value of 0 results in addition of 1 pseudo-count to reference and variant read counts.
 *  `tumor_sample_purity`: relevant where SCHISM is used for cellularity estimation.
   * each item under this subsection will be a sampleID followed by its estimated purity level
     e.g. (TUM: 0.8)
 
 #### Hypothesis Test
 * `hypothesis_test`:
-  * `test_level`: "mutations" or "clusters". Choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (link here). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix.
-  * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis
+  * `test_level`: "mutations" or "clusters". The choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (link here). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix.
+  * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis.
   * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
 
 #### Genetic Algorithm (GA)
 * `genetic_algorithm`:
- * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence. When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instruction available [here](Advanced-Usage)). 
+ * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence (serial). When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instructions available in [usage example](Usage-Example) page). 
  * `generation_count`: integer, the number of generations to run in each GA instance.
  * `generation_size`: integer, the number of tree topologies in each generation of GA.
  * `random_object_fraction`: fractional value in [0,1], the proportion of tree topologies in each generation that are not descendant of topologies from previous generations, and are randomly generated
