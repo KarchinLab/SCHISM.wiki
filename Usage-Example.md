@@ -1,4 +1,4 @@
-This page covers two example usage corresponding to the two operational modes of `runSchism` master script.
+This page covers two usage examples corresponding to the two operational modes of `runSchism` master script.
 
 The input files, along with example outputs are available at:
 
