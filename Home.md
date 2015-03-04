@@ -11,22 +11,21 @@ Next, an implementation of genetic algorithm (GA) based on a fitness function th
 ## Links
 * [Installation](Installation)
 * [Tutorial](Tutorial)
-* [Example Usage](Example-Usage)
-* [Advanced Usage](Advanced-Usage)
+* [Usage Examples](Usage-Examples)
 
 ## Releases 
 
-* SCHISM-0.0.0 2014-02-26    Initial release, concurrent with manuscript publication
+* SCHISM-0.0.0 2014-02-26    Initial release at the time of manuscript publication
 
 ## Citation
 
 If you use SCHISM in your research, please cite:
 
-* Niknafs et al. SubClonal Hierarchy Inference from Somatic Mutations: automatic reconstruction of cancer evolutionary trees from multi-region next generation sequencing <http://biorxiv.org/content/early/2014/11/26/011833>
+* Niknafs N, Beleva-Guthrie V, Naiman DQ, and Karchin R. SubClonal Hierarchy Inference from Somatic Mutations: automatic reconstruction of cancer evolutionary trees from multi-region next generation sequencing <http://biorxiv.org/content/early/2014/11/26/011833>
 
 [to be substituted with journal url]
 ## Availability
-Stable releases of SCHISM are available from KarchinLab webpage at <http://karchinlab.org/apps/appSchism>
+Stable releases of SCHISM are available from KarchinLab website at <http://karchinlab.org/apps/appSchism>
 
 ## Support
 Please contact the package developer Noushin Niknafs (niknafs at jhu dot edu) with suggestions, questions or bug reports.
