@@ -2,8 +2,8 @@ This page covers two example usage corresponding to the two operational modes of
 
 The input files, along with example outputs are available at:
 
-* Sequential Mode [Example 1](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E1.tar.gz)
-* Step-Through Mode [Example 2](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E2.tar.gz) 
+* Sequential Mode ([E1](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E1.tar.gz))
+* Step-Through Mode ([E2](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E2.tar.gz))
 
 Please download and decompress the tar balls above in your path of choice. Next, change the `working_dir`
 parameter in the example configuration files (i.e. `E1.yaml` or `E2.yaml`) to the absolute path of the directories where the input files are located in each example. At this point, you are ready to follow the instructions below.
