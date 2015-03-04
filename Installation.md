@@ -34,6 +34,6 @@ As mentioned above, a template SCHISM configuration file is included in installa
 ### Dependencies
 * numpy >= 1.7.1
 * scipy >= 0.12.0
-* matplotlib >= 1.3.0
+* matplotlib >= 1.2.0
 * PyYAML >= 3.11 
 * python-igraph >= 0.7.0 (required for consensus tree visualization)
