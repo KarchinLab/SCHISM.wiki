@@ -22,14 +22,14 @@ The `runSchism` master script should be available on your system path. You can v
 which runSchism
 runSchism --help
 ```
-Finally, a template SCHISM configuration file is included in installation bundle uder `data/schism.yaml`.
+Finally, a template SCHISM configuration file is included in installation bundle uder `/data`.
 
 #### Local Usage
 Decompress the installation bundle in a desired destination directory. Make sure that destination directory is present on your system's `PATH`. Then, you can call 
 ```
 runSchism --help
 ```
-As mentioned above, a template SCHISM configuration file is included in installation bundle uder `data/schism.yaml`.
+As mentioned above, a template SCHISM configuration file is included in installation bundle uder `/data`.
 
 ### Dependencies
 * numpy >= 1.7.1
