@@ -2,7 +2,7 @@ This page covers two example usage corresponding to the two operational modes of
 
 The input files, along with example outputs are available at:
 
-* Example 1: Sequential Mode [[http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E1.tar.gz]] 
+* Sequential Mode [Example 1[http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E1.tar.gz]] 
 * Example 2: Step-Through Mode [[http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E2.tar.gz]] 
 
 Please download and decompress the tar balls above in your path of choice. Next, change the `working_dir`
