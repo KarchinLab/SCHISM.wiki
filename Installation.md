@@ -11,14 +11,25 @@ tar zxvf SCHISM-0.0.0.tar.gz
 cd SCHISM-0.0.0
 python setup.py install
 ```
-
 Once the installation finishes, you can confirm that schism was successfully installed by calling:
 ```
 python -c "import SCHISM; print SCHISM.__version__"
 ```
-The above command should print out the SCHISM version you have installed.
+from your command line. The above command should print out the SCHISM version you have installed.
 
-[should we instruct them about copying the schism master script to the binaries directory?]
+The `runSchism` master script should be available on your system path. You can verify this by calling:
+```
+which runSchism
+runSchism --help
+```
+Finally, a template SCHISM configuration file is included in installation bundle uder `data/schism.yaml`.
+
+#### Local Usage
+Decompress the installation bundle in a desired destination directory. Make sure that destination directory is present on your system's `PATH`. Then, you can call 
+```
+runSchism --help
+```
+As mentioned above, a template SCHISM configuration file is included in installation bundle uder `data/schism.yaml`.
 
 ### Dependencies
 * numpy >= 1.7.1
