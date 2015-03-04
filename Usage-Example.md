@@ -6,7 +6,7 @@ The input files, along with example outputs are available at:
 * Example 2: Step-Through Mode [add output link here]
 
 Please download and decompress the tar balls above in your path of choice. Next, change the `working_dir`
-parameter in example configuration files (i.e. `E1.yaml` or `E2.yaml`) to absolute path of the directories where the input files are located. At this point, you are ready to follow the instructions below.
+parameter in the example configuration files (i.e. `E1.yaml` or `E2.yaml`) to the absolute path of the directories where the input files are located in each example. At this point, you are ready to follow the instructions below.
 
 ## Sequential Mode
 
