@@ -14,7 +14,7 @@ runSchism analyze -c experiment.yaml
 ```
 where the input configuration file `experiment.yaml` contains the parameter settings and analysis choices. 
 
-The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see  [usage examples](Usage-Example#step-thru-mode) for more details.
+The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see  [usage examples](Usage-Examples#step-thru-mode) for more details.
 
 ## Input Data
 
@@ -76,7 +76,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 
 #### Genetic Algorithm (GA)
 * `genetic_algorithm`:
- * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence (serial). When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instructions available in [usage example](Usage-Example) page). 
+ * `instance_count`: integer, the number of independent runs of genetic algorithm to be performed. Typically, SCHISM will run the independent instances of GA in sequence (serial). When studying complex trees (node counts > 10), advanced users with access to parallel computing resources can run the independent GA instances in parallel to reduce the computation time (instructions available in [usage examples](Usage-Examples) page). 
  * `generation_count`: integer, the number of generations to run in each GA instance.
  * `generation_size`: integer, the number of tree topologies in each generation of GA.
  * `random_object_fraction`: fractional value in [0,1], the proportion of tree topologies in each generation that are not descendant of topologies from previous generations, and are randomly generated
