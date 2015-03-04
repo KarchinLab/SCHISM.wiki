@@ -1,6 +1,12 @@
-The input files for the usage examples on this page are distributed with SCHISM package bundle, and are available under `data` directory. Corresponding output files are available at:
+This page covers two example usage corresponding to the two operational modes of `runSchism` master script.
+
+The input files, along with example outputs are available at:
+
 * Example 1: Sequential Mode [add output link here]
 * Example 2: Step-Through Mode [add output link here]
+
+Please install and decompress the tar balls above in your path of choice. Next, change the `working_dir`
+parameter in example configuration files (i.e. `E1.yaml` or `E2.yaml`) to absolute path of the directories where the input files are located. At this point, you are ready to follow the instructions below.
 
 ## Sequential Mode
 
