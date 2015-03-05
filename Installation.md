@@ -3,9 +3,7 @@
 You can download the installation bundle corresponding to the most recent stable release of SCHISM from 
 
 <http://karchinlab.org/apps/appSchism.html>
-
 or
-
 <https://github.com/Niknafs/SCHISM/releases>
 
 
