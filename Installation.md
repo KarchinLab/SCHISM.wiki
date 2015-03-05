@@ -9,8 +9,8 @@ Please make sure that you have all the dependencies listed below on your system.
 
 Usage example files are available at
 
-  * [Example 1](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E1.tar.gz) <br>
-  * [Example 2](http://karchinlab.org/~nniknafs/SCHISM-bundle/data/E2.tar.gz)
+  * [Example 1](http://karchinlab.org/apps/schism/examples/E1.tar.gz) <br>
+  * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
 
 
 ####System-Wide Installation
