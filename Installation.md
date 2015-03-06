@@ -7,7 +7,7 @@ You can download the installation bundle corresponding to the most recent stable
 
 Please make sure that you have all the dependencies listed [below](Installation#dependencies) on your system. 
 
-Usage example files are available at
+Usage example files are available at:
 
   * [Example 1](http://karchinlab.org/apps/schism/examples/E1.tar.gz) <br>
   * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
