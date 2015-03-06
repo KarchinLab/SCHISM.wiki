@@ -1,7 +1,7 @@
 This page covers two usage examples corresponding to the two operational modes of `runSchism` master script.
 
 The input files, along with example outputs are available at:
-http://karchinlab.org/apps/schism/examples/E1.tar.gz
+
 * Sequential Mode ([E1](http://karchinlab.org/apps/schism/examples/E1.tar.gz))
 * Step-Through Mode ([E2](http://karchinlab.org/apps/schism/examples/E2.tar.gz))
 
