@@ -5,7 +5,7 @@ You can download the installation bundle corresponding to the most recent stable
   * <http://karchinlab.org/apps/appSchism.html><br>
   * <https://github.com/Niknafs/SCHISM/releases>
 
-Please make sure that you have all the dependencies listed below on your system. 
+Please make sure that you have all the dependencies listed [below](Installation#Dependencies) on your system. 
 
 Usage example files are available at
 
