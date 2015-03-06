@@ -5,9 +5,9 @@ http://karchinlab.org/apps/schism/examples/E1.tar.gz
 * Sequential Mode ([E1](http://karchinlab.org/apps/schism/examples/E1.tar.gz))
 * Step-Through Mode ([E2](http://karchinlab.org/apps/schism/examples/E2.tar.gz))
 
-Please download and decompress the tar balls above in your path of choice. 
+Please download and decompress the tar balls above in your path of choice. Each example directory includes a wrapper shell script, including all analysis steps described below. You can either use the provided wrapper scripts or make direct calls to `runSchism`. 
 
-Each example directory includes a wrapper shell script, including all analysis steps described below. You can either use the provided wrapper scripts or make direct calls to `runSchism`. If you decide to make direct calls, change the `working_dir` parameter in the example configuration files (i.e. `E1.yaml` or `E2.yaml`) to the absolute path of the directories where the input files are located in each example. At this point, you are ready to follow the instructions below.
+If you decide to make direct calls, change the `working_dir` parameter in the example configuration files (i.e. `E1.yaml` or `E2.yaml`) to the absolute path of the directories where the input files are located in each example. At this point, you are ready to follow the instructions below.
 
 ## Sequential Mode
 
