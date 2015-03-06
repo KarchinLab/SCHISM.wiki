@@ -15,12 +15,10 @@ Usage example files are available at
 
 ####System-Wide Installation
 
-Next, decompress the tar bundle and install SCHISM by making the call below from your system's command line.
+You can install SCHISM by making the call below from your system's command line.
 
 ```
-tar zxvf SCHISM-0.0.0.tar.gz
-cd SCHISM-0.0.0
-python setup.py install
+pip install SCHISM-0.0.0.tar.gz
 ```
 Once the installation finishes, you can confirm that schism was successfully installed by calling:
 ```
@@ -33,7 +31,7 @@ The `runSchism` master script should be available on your system path. You can v
 which runSchism
 runSchism --help
 ```
-Finally, a template SCHISM configuration file is included in installation bundle uder `/data`.
+Finally, a template SCHISM configuration file is included in installation tar ball uder `/data`.
 
 #### Local Usage
 Decompress the installation bundle in a desired destination directory. Make sure that destination directory is present on your system's `PATH`. Then, you can call 
