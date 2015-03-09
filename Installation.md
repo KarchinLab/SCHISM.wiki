@@ -13,7 +13,7 @@ Usage example files are available at:
   * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
 
 
-####System-Wide Installation
+###System-Wide Installation
 
 You can install SCHISM by making the call below from your system's command line.
 
@@ -33,7 +33,7 @@ runSchism --help
 ```
 Finally, a template SCHISM configuration file is included in installation tar ball uder `/data`.
 
-#### Local Usage
+### Local Usage
 Decompress the installation bundle in a desired destination directory. Make sure that destination directory is present on your system's `PATH`. Then, you can call 
 ```
 runSchism --help
