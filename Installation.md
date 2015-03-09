@@ -46,3 +46,5 @@ As mentioned above, a template SCHISM configuration file is included in installa
 * matplotlib >= 1.2.0
 * PyYAML >= 3.11 
 * python-igraph >= 0.7.0 (required for consensus tree visualization)
+
+You can install 
