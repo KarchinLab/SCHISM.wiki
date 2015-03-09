@@ -47,7 +47,7 @@ As mentioned above, a template SCHISM configuration file is included in installa
 * PyYAML >= 3.11 
 * python-igraph >= 0.7.0 (required for consensus tree visualization)
 
-You can install all dependencies other than `python-igraph` by calling 
+You can install all dependencies other than `python-igraph` using the requirements file included in the SCHISM bundle. 
 ```
 pip install -r REQUIREMENTS.txt
 ```
