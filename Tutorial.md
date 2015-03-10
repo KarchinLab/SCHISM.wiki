@@ -20,9 +20,9 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [Argument] [options]
 
 Arguments:
- * Sequential mode [1](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#sequential-mode): 
+ * [Sequential mode](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#sequential-mode): 
    * `analyze`: calls `runSchism` to perform all analysis steps
- * Step-through mode:
+ * [Step-Through mode](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#step-through-mode):
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
    * `hypothesis_test`: perform hypothesis test <br>
    * `plot_cpov`: visualize hypothesis test results <br>
@@ -31,9 +31,9 @@ Arguments:
    * `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA <br>
 
 Options:
- * Sequential mode:
+ * [Sequential mode](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#sequential-mode):
    * `-c`, `--config`: analysis configuration file
- * Step-Through mode:
+ * [Step-Through mode](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#step-through-mode):
    * `-c`, `--config`: analysis configuration file
    * `-m`, `--mode`: GA run mode (`serial` or `parallel`), should accompany `run_ga` argument
    * `-r`, `runID`: GA run ID, numeric value ranging from 1 to `instance_count` parameter in configuration file, should accompany `run_ga` argument if `mode` is set to parallel
