@@ -20,14 +20,14 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [Argument] [options]
 
 Arguments:
- * sequential mode: [<argument><description><relevant operational mode> <br>
-   `analyze`: call `runSchism` in sequential mode
-   `prepare_for_hypothesis_test`: prepare input data for hypothesis test, step-through mode
-   `hypothesis_test`: perform hypothesis test, step-through mode
-   `plot_cpov`: visualize hypothesis test results, step-through mode
-   `run_ga`: run genetic algorithm, step-through mode
-   `summarize_ga_results`: gather results from independent runs of GA, generate summary plots, step-through mode
-   `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA
+ * sequential mode: \[```<argument><description><relevant operational mode>```\] <br>
+   `analyze`: call `runSchism` in sequential mode <br>
+   `prepare_for_hypothesis_test`: prepare input data for hypothesis test, step-through mode <br>
+   `hypothesis_test`: perform hypothesis test, step-through mode <br>
+   `plot_cpov`: visualize hypothesis test results, step-through mode <br>
+   `run_ga`: run genetic algorithm, step-through mode <br>
+   `summarize_ga_results`: gather results from independent runs of GA, generate summary plots, step-through mode <br>
+   `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA, step-through mode <br>
 
 options:
     -c    --config    schism analysis configuration file (required regardless of argument choice)
