@@ -21,12 +21,12 @@ runSchism [Argument] [options]
 
 Arguments:
  * sequential mode: \[```<argument><description><relevant operational mode>```\] <br>
-   `analyze`: call `runSchism` in sequential mode <br>
-   `prepare_for_hypothesis_test`: prepare input data for hypothesis test, step-through mode <br>
-   `hypothesis_test`: perform hypothesis test, step-through mode <br>
-   `plot_cpov`: visualize hypothesis test results, step-through mode <br>
-   `run_ga`: run genetic algorithm, step-through mode <br>
-   `summarize_ga_results`: gather results from independent runs of GA, generate summary plots, step-through mode <br>
+   * `analyze`: call `runSchism`, sequential mode <br>
+   * `prepare_for_hypothesis_test`: prepare input data for hypothesis test, step-through mode <br>
+   * `hypothesis_test`: perform hypothesis test, step-through mode <br>
+   * `plot_cpov`: visualize hypothesis test results, step-through mode <br>
+   * `run_ga`: run genetic algorithm, step-through mode <br>
+   * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots, step-through mode <br>
    `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA, step-through mode <br>
 
 options:
