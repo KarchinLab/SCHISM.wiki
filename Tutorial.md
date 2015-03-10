@@ -18,6 +18,21 @@ The second mode intended for more advanced users allows making punctuated calls 
 
 #### Usage
 
+runSchism [argument] [options]
+
+Arguments:
+     analyze 
+     prepare_for_hypothesis_test
+     hypothesis_test
+     plot_cpov
+     run_ga
+     summarize_ga_results
+     consensus_tree
+
+options:
+    -c    --config    schism analysis configuration file (required regardless of argument choice)
+    -m 
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
