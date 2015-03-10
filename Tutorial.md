@@ -1,9 +1,8 @@
 ## Running SCHISM
 
-You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. The script `runSchism` should be available on your system's path if the installation of SCHISM completed successfully. You can verify this by running:
+You can run SCHISM on your input data by making calls to `runSchism` master script from command line, which can be used in two operational modes. The script `runSchism` should be available on your system's path if the installation of SCHISM completed successfully. You can verify this by calling:
 
 ```
-chmod u+x runSchism
 runSchism --help
 ```
 The above command should print out the help message.
