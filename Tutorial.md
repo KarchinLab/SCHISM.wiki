@@ -16,6 +16,14 @@ where the input configuration file `experiment.yaml` contains the parameter sett
 
 The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see  [usage examples](Usage-Examples#step-thru-mode) for more details.
 
+#### Usage
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 ## Input Data
 
 SCHISM analysis requires two input files. The first input is a tab-delimited file that assigns each somatic mutation to a mutation cluster<a name="cluster-input"></a>, following the format:
