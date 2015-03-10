@@ -20,7 +20,7 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [Argument] [options]
 
 Arguments:
- * sequential mode:
+ * sequential mode:<br>
    `analyze`         call `runSchism` in sequential mode
 
 analyze 
