@@ -21,9 +21,9 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [argument] [options]
 
 Arguments:
-    > analyze 
-    > prepare_for_hypothesis_test
-     hypothesis_test
+> analyze 
+> prepare_for_hypothesis_test
+hypothesis_test
      plot_cpov
      run_ga
      summarize_ga_results
