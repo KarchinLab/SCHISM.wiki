@@ -18,9 +18,11 @@ The second mode intended for more advanced users allows making punctuated calls 
 
 #### Usage
 
-runSchism [argument] [options]
+runSchism [Argument] [options]
 
 Arguments:
+ * `analyze`  call `runSchism` in sequential mode
+
 analyze 
 prepare_for_hypothesis_test
 hypothesis_test
