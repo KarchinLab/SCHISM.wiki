@@ -49,7 +49,7 @@ As mentioned above, a template SCHISM configuration file is included in installa
 
 Please note that using the command suggested for system-wide installation ensures that all the above dependencies are available on your system, with the exception of python-igraph.
 
-To install python-igraph, please follow the directions <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a> which cover `python-igraph` dependencies (`Cairo`, `Pycairo` and `C` igraph core).
+To install python-igraph, please follow the directions <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a> which cover python-igraph dependencies (`Cairo`, `Pycairo` and `C` igraph core).
 <!---
 However, the plot functionality of igraph requires `Cairo` library and `Pycairo` python package. More details can be found <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a>.
 -->
