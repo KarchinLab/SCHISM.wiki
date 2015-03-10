@@ -51,4 +51,4 @@ Please note that using the command suggested for system-wide installation ensure
 
 However, the plot functionality of igraph requires `Cairo` library and `Pycairo` python package. More details can be found <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a>.
 
-Disclaimer: If your system does not meet the requirements for neither numpy nor scipy, the `pip install` command will fail due to build dependencies of scipy on numpy---known issue <a href="https://github.com/pypa/pip/issues/25">here</a>. In this case, a work-around is to `pip install` numpy and scipy in sequence and then proceed to SCHISM installation.
+Disclaimer: If your system does not meet the requirements for neither numpy nor scipy, the `pip install` command will fail due to installaton dependency of scipy on numpy---known issue <a href="https://github.com/pypa/pip/issues/25">here</a>. In this case, a work-around is to `pip install` numpy and scipy in sequence and then proceed to SCHISM installation.
