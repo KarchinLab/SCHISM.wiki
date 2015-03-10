@@ -20,7 +20,7 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [Argument] [options]
 
 Arguments:
- * Sequential mode: 
+ * Sequential mode [1](https://github.com/Niknafs/SCHISM/wiki/Usage-Examples#sequential-mode): 
    * `analyze`: calls `runSchism` to perform all analysis steps
  * Step-through mode:
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
