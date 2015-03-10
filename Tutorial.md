@@ -15,7 +15,7 @@ where the input configuration file `experiment.yaml` contains the parameter sett
 
 The second mode intended for more advanced users allows making punctuated calls to `runSchism` script to perform the specific desired analysis step (Step-Through mode). This operational mode also enables optional parallelization of independent genetic algorithm runs. Please see  [usage examples](Usage-Examples#step-thru-mode) for more details.
 
-#### Usage
+#### Commandline Usage:
 
 runSchism [Argument] [options]
 
@@ -30,7 +30,13 @@ Arguments:
    * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots <br>
    * `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA <br>
 
-
+Options:
+ * Sequential mode:
+   * `-c`, `--config`: analysis configuration file
+ * Step-Through mode:
+   * `-c`, `--config`: analysis configuration file
+   * `-m`, `--mode`: GA run mode (`serial` or `parallel`), should accompany `run_ga` argument
+   * `-r`, `runID`: GA run ID, numeric value ranging from 1 to `instance_count` parameter in configuration file, should accompany `run_ga` argument if `mode` is set to parallel
 
 ## Input Data
 
