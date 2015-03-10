@@ -30,15 +30,7 @@ Arguments:
    * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots <br>
    * `consensus_tree`: generate and visualize the consensus of maximum fitness trees across all runs of GA <br>
 
-options:
-    -c    --config    schism analysis configuration file (required regardless of argument choice)
-    -m 
 
-| Argument      | Description              | Operational Mode  |
-| ------------- |:-------------:| -----:          |
-| analyze     | right-aligned | sequential |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 ## Input Data
 
