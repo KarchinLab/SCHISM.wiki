@@ -34,6 +34,7 @@ sampleID        mutationID      cellularity     sd
 Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`. 
 
 In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, the resulting `output_prefix.HT.cpov.pdf` will be a binary heatmap where white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
+<a name="vote-cpov"></a>
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image2.png| height = 400px]]  
 </p>
@@ -130,7 +131,7 @@ Please note that a single cellularity value for each cluster is available in thi
    ```
    runSchism plot_cpov -c E2.yaml
    ```
-
+<a name="raw-cpov"></a>
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image7.png| height = 400px]]  
 </p>
