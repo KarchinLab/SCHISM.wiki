@@ -21,8 +21,8 @@ The second mode intended for more advanced users allows making punctuated calls 
 runSchism [argument] [options]
 
 Arguments:
-> analyze 
-> prepare_for_hypothesis_test
+analyze 
+prepare_for_hypothesis_test
 hypothesis_test
      plot_cpov
      run_ga
@@ -33,9 +33,9 @@ options:
     -c    --config    schism analysis configuration file (required regardless of argument choice)
     -m 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| Argument      | Description              | Operational Mode  |
+| ------------- |:-------------:| -----:          |
+| analyze     | right-aligned | sequential |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
