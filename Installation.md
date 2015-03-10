@@ -47,8 +47,4 @@ As mentioned above, a template SCHISM configuration file is included in installa
 * PyYAML >= 3.11 
 * python-igraph >= 0.7.0 (required for consensus tree visualization)
 
-You can install all dependencies other than `python-igraph` using the requirements file included in SCHISM installation bundle. 
-```
-pip install -r REQUIREMENTS.txt
-```
-An igraph installation guide is available <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a>.
+Please note that using the command suggested for system-wide installation ensures that all the above dependencies are available on your system by default. However, the plotting functionality of igraph requires `Cairo` library and `Pycairo` python package. More details can be found <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">here</a>.
