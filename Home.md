@@ -33,7 +33,7 @@ Stable releases of SCHISM are available from KarchinLab website at
 
 Basic functionality of SCHISM scripts developed in python should be available across all platforms. 
 
-The plotting functionality of SCHISM relies on matplotlib, igraph c core and python-igraph. Matplotlib should run across all platforms. igraph dependencies (c core, and python-igraph), however, have been tested on linux distributions Fedora and Ubuntu only. An installation guide for igraph dependencies is available on the project wiki page. 
+The plotting functionality of SCHISM relies on matplotlib, igraph c core and python-igraph. Matplotlib should run across all platforms. igraph dependencies (c core, and python-igraph), however, have been tested on Fedora and Ubuntu linux distributions only. An installation <a href="https://gist.github.com/Niknafs/6b50d9df9d5396a2e92e">guide</a> for igraph dependencies is available on the project wiki page. 
 
 ## Support
 Please contact the package developer Noushin Niknafs (niknafs at jhu dot edu) with suggestions, questions or bug reports.
