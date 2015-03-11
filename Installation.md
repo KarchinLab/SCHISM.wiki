@@ -18,8 +18,18 @@ Usage example files are available at:
 You can install SCHISM by making the call below from your system's command line.
 
 ```
-pip install SCHISM-0.0.0.tar.gz
+pip install SCHISM-1.0.0.tar.gz
 ```
+
+Please note  that if you download the bundle from github release page (as opposed to karchinlab website), you need to run the following step before the `pip install` step above.
+
+```
+# make source distribution
+python setup.py sdist
+# now pip install from source distribution
+pip install dist/SCHISM-1.0.0.tar.gz
+```
+
 Once the installation finishes, you can confirm that schism was successfully installed by calling:
 ```
 python -c "import SCHISM; print SCHISM.__version__"
