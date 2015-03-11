@@ -15,7 +15,7 @@ Next, an implementation of genetic algorithm (GA) based on a fitness function th
 
 ## Releases 
 
-* SCHISM-0.0.0 2015-03-05    Initial release at the time of manuscript publication
+* SCHISM-1.0.0 2015-03-10    Initial release at the time of manuscript publication
 
 ## Citation
 
@@ -30,5 +30,3 @@ Stable releases of SCHISM are available from KarchinLab website at <http://karch
 
 ## Support
 Please contact the package developer Noushin Niknafs (niknafs at jhu dot edu) with suggestions, questions or bug reports.
-
-[do we need to have a user group?]
