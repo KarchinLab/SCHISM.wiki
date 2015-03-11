@@ -27,8 +27,8 @@ If you use SCHISM in your research, please cite:
 ## Availability
 Stable releases of SCHISM are available from KarchinLab website at 
  * <http://karchinlab.org/apps/appSchism> 
- * <https://github.com/Niknafs/SCHISM/releases>
-
+<!-- * <https://github.com/Niknafs/SCHISM/releases>
+-->
 ## Platform
 
 Basic functionality of SCHISM scripts developed in python should be available across all platforms. 
