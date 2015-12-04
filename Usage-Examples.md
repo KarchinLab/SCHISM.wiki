@@ -19,7 +19,7 @@ In this simulated example, we make the assumption that all somatic mutations are
 </p>
 The data corresponding to this example can be found in SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it run all SCHISM analysis steps in order, by calling:
 ```
-runSchsim analyze --config E1.yaml
+runSchism analyze --config E1.yaml
 ```
 The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.yaml`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
 
