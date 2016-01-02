@@ -31,7 +31,9 @@ Now with the docker image ready, it is convenient to generate an alias when maki
 
 ```
 # generate a command line alias for runSchism runner script. 
-# Substitute the /path/to/working/dir to point the directory where run results will be stored in both instances. # This is typically the same directory where the configuration file resides.
+# Substitute the /path/to/working/dir to point the directory where 
+# run results will be stored in both instances. 
+# This is typically the same directory where the configuration file resides.
 
 dockerRunSchism="docker run -i -t -v /path/to/working/dir/:/path/to/working/dir/ schism:1.0.1 runSchism" 
 ```
