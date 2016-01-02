@@ -12,6 +12,41 @@ Usage example files are available at:
   * [Example 1](http://karchinlab.org/apps/schism/examples/E1.tar.gz) <br>
   * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
 
+### Running SCHISM from Docker Image
+
+Under certain circumstances, Mac or windows users may find it more convenient to run SCHISM inside a docker container. A docker image of an ubuntu environment with SCHISM installed is made available with every package release. 
+
+
+To run SCHISM from a docker container, please make sure that you have [Docker-Toolbox](https://www.docker.com/docker-toolbox) installed on your machine. Next, initiate a docker quickstart terminal.
+
+Please download the desired SCHISM docker image from [here](http://karchinlab.org/apps/appSchism.html), and from the command line call
+
+```
+# decompress the docker image
+gunzip SCHISM-1.0.1.docker-image.tar.gz
+# load the image in docker image list. This step may take a minute.
+docker load < SCHISM-1.0.1.docker-image.tar
+```
+Now with the docker image ready, it is convenient to generate an alias when making calls to `runSchism` runner script. Using this alias, you can run SCHISM in a docker container with minimal syntax change.
+
+```
+# generate a command line alias for runSchism runner script. 
+# Substitute the /path/to/working/dir to point the directory where run results will be stored in both instances. # This is typically the same directory where the configuration file resides.
+
+dockerRunSchism="docker run -i -t -v /path/to/working/dir/:/path/to/working/dir/ schism:1.0.1 runSchism" 
+```
+
+At this point, you make calls to runSchism as usual, but substitute 'runSchism' with dockerRunSchism.
+
+```
+$dockerRunSchism analyze -c /path/to/working/dir/experiment.yaml
+```
+
+
+
+
+
+
 
 ###System-Wide Installation
 
