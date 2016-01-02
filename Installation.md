@@ -44,7 +44,7 @@ At this point, you make calls to runSchism as usual, but substitute 'runSchism' 
 $dockerRunSchism analyze -c /path/to/working/dir/experiment.yaml
 ```
 
-will be equivalent of `runSchism analyze -c /path/to/working/dir/experiment.yaml`, run inside a container.
+will be the equivalent of `runSchism analyze -c /path/to/working/dir/experiment.yaml`, run inside a container.
 
 
 ###System-Wide Installation
