@@ -38,16 +38,13 @@ Now with the docker image ready, it is convenient to generate an alias when maki
 dockerRunSchism="docker run -i -t -v /path/to/working/dir/:/path/to/working/dir/ schism:1.0.1 runSchism" 
 ```
 
-At this point, you make calls to runSchism as usual, but substitute 'runSchism' with dockerRunSchism.
+At this point, you make calls to runSchism as usual, but substitute 'runSchism' with dockerRunSchism. For instance
 
 ```
 $dockerRunSchism analyze -c /path/to/working/dir/experiment.yaml
 ```
 
-
-
-
-
+will be equivalent of `runSchism analyze -c /path/to/working/dir/experiment.yaml`, run inside a container.
 
 
 ###System-Wide Installation
