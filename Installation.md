@@ -52,7 +52,7 @@ will be the equivalent of `runSchism analyze -c /path/to/working/dir/experiment.
 You can install SCHISM by making the call below from your system's command line.
 
 ```
-pip install SCHISM-1.0.0.tar.gz
+pip install SCHISM-1.1.0.tar.gz
 ```
 
 Please note  that if you download the bundle from github release page (as opposed to karchinlab website), you need to run the following step before the `pip install` step above.
@@ -61,7 +61,7 @@ Please note  that if you download the bundle from github release page (as oppose
 # make source distribution
 python setup.py sdist
 # now pip install from source distribution
-pip install dist/SCHISM-1.0.0.tar.gz
+pip install dist/SCHISM-1.1.0.tar.gz
 ```
 
 Once the installation finishes, you can confirm that schism was successfully installed by calling:
@@ -82,6 +82,10 @@ Decompress the installation bundle in a desired destination directory. Make sure
 ```
 runSchism --help
 ```
+Alternatively, SCHISM can be installed in user home directory, where system-wide privileges are not available.
+```
+pip install --user dist/SCHISM-1.1.0.tar.gz
+```
 As mentioned above, a template SCHISM configuration file is included in installation bundle uder `/data`.
 
 ### Dependencies
@@ -90,6 +94,7 @@ As mentioned above, a template SCHISM configuration file is included in installa
 * matplotlib >= 1.2.0
 * PyYAML >= 3.11 
 * python-igraph >= 0.7.0 (required for consensus tree visualization)
+* sklearn >= 0.14
 
 Please note that using the command suggested for system-wide installation ensures that all the above dependencies are available on your system, with the exception of python-igraph.
 
