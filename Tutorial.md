@@ -25,8 +25,8 @@ Arguments:
  * [Step-Through mode](Usage-Examples#step-through-mode):
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
    * `hypothesis_test`: perform hypothesis test <br>
-   * `cluster_mutations`: cluster mutations based on their hypothesis test results
-   * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above.
+   * `cluster_mutations`: cluster mutations based on their hypothesis test results (optional)
+   * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above. (optional)
    * `plot_cpov`: visualize hypothesis test results <br>
    * `run_ga`: run genetic algorithm <br>
    * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots <br>
@@ -71,7 +71,7 @@ sampleID    mutationID    cellularity    sd
   MET           2            0.982      0.089
 ```
 
-Update: a new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
+Update: A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
   
 ## Configuration File
 
@@ -108,11 +108,16 @@ The analysis configuration passes the user parameter settings and analysis choic
  * `min_cluster_count`: minimum number of clusters.
  * `max_cluster_count`: maximum number of clusters.
  * `verbose`: verbosity binary flag.
- * `min_preference`: minimum value of preference parameter (when `algorithm` is set to `AP`)
- * `max_preference`: maximum value of preference parameter (when `algorithm` is set to `AP`)
- * `preference_increments`: increments in preference grid search (when `algorithm` is set to `AP`)
- 
-
+ * `min_preference`: minimum value of preference parameter (when `algorithm` is `AP`)
+ * `max_preference`: maximum value of preference parameter (when `algorithm` is `AP`)
+ * `preference_increments`: increments in preference grid search (when `algorithm` is `AP`)
+ * `min_eps`: minimum value of epsilon parameter (when `algorithm` is `DBSCAN`)
+ * `max_eps`: maximum value of epsilon parameter (when `algorithm` is `DBSCAN`)
+ * `eps_increments`: increments in epsilon grid search (when `algorithm` is `DBSCAN`)
+ * `min_minPts`: minimum value of minPts parameter (when `algorithm` is `DBSCAN`)
+ * `max_minPts`: maximum value of minPts parameter (when `algorithm` is `DBSCAN`)
+ * `minPts_increments`: increments in minPts grid search (when `algorithm` is `DBSCAN`)
+ * `n_init`: number of random initializations (when `algorithm` is `KMeans`) 
 
 #### Genetic Algorithm (GA)
 * `genetic_algorithm`:
