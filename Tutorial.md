@@ -25,7 +25,7 @@ Arguments:
  * [Step-Through mode](Usage-Examples#step-through-mode):
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
    * `hypothesis_test`: perform hypothesis test <br>
-   * `cluster_mutations`: cluster mutations based on their hypothesis test results (optional)
+   * `cluster_mutations`: cluster mutations based on their hypothesis test results ([optional](#clusterupdate))
    * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above ([optional](#clusterupdate))
    * `plot_cpov`: visualize hypothesis test results <br>
    * `run_ga`: run genetic algorithm <br>
@@ -133,40 +133,56 @@ The analysis configuration passes the user parameter settings and analysis choic
 ## Analysis Steps
 The SCHISM analysis of input mutation data involves the following steps:
 
-1. Preparation of input data for the hypothesis test module
+1. `prepare_for_hypothesis_test`: Preparation of input data for the hypothesis test module
   * input:  `mutation_to_cluster_assignment` and 
      * `mutation_raw_input` if using SCHISM cellularity estimation 
      * `mutation_cellularity_input` if using external cellularity estimates
   * output: `output_prefix.cluster.cellularity` and 
      * `output_prefix.mutation.cellularity` if using SCHISM cellularity estimation
-2. Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
+2. `hypothesis_test`:  Performing SCHISM hypothesis test to derive mutation and cluster precedence order violation matrices
   * input:
-     * `output_prefix.cluster.cellularity` if `test_level` equals "clusters" 
+     * `output_prefix.cluster.cellularity` if `test_level` equals "clusters" and `cluster_analysis` is not set to `schism`
      * `output_prefix.mutation.cellularity` if `test_level` equals "mutations" and using SCHISM for cellularity estimation
      * `mutation_cellularity_input` if `test_level` equals "mutations" and using external tools for cellularity estimation
  * output:
      * `output_prefix.HT.pov` if `test_level` equals "mutations"
-     * `output_prefix.HT.cpov`
+     * `output_prefix.HT.cpov` if `cluster_analysis` is not "schism" 
      * `output_prefix.HT.pvalues` if `store_pvalues` is set to True
-3. Visualization of hypothesis test results
+
+2.1 `cluster_mutations`: (New) Performing clustering of mutations based on their hypothesis test results.
+  * input:
+     * `output_prefix.HT.pov` 
+  * output: 
+     * `mutation_to_cluster_assignment`
+
+2.2 `confirm_clusters`: (New) Validate the clustering results after review by user
+  * input:
+     * `mutation_to_cluster_assignment`
+     * `output_prefix.HT.pov` 
+     * `output_prefix.mutation.cellularity` 
+  * output:
+     * `output_prefix.HT.cpov`
+     * `output_prefix.cluster.cellularity`
+
+3. `plot_cpov`: Visualization of hypothesis test results
  * input:
    * `output_prefix.HT.cpov`
  * output:
    * `output_prefix.HT.cpov.pdf`
-4. Genetic Algorithm (GA) search to sample candidate tree topologies
+4. `run_ga`: Genetic Algorithm (GA) search to sample candidate tree topologies
  * input: 
      * `output_prefix.HT.cpov`
      * `output_prefix.cluster.cellularity`
  * output:
      * `output_prefix.GA.r{instanceID}.trace`
-5. Merging the results from independent runs of the GA, and generating summary trace plots
+5. `summarize_ga_results`: Merging the results from independent runs of the GA, and generating summary trace plots
  * input:
      * `output_prefix.GA.r{instanceID}.trace`
  * output:
      * `output_prefix.GA.trace`
      * `output_prefix.GA.fitnessTrace.pdf`
      * `output_prefix.GA.topTreeCount.pdf`
-6. Derivation and Visualization of the consensus tree
+6. `consensus_tree`: Derivation and Visualization of the consensus tree
  * input:
      * `output_prefix.GA.trace`
  * output:
