@@ -25,6 +25,8 @@ Arguments:
  * [Step-Through mode](Usage-Examples#step-through-mode):
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
    * `hypothesis_test`: perform hypothesis test <br>
+   * `cluster_mutations`: cluster mutations based on their hypothesis test results
+   * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above.
    * `plot_cpov`: visualize hypothesis test results <br>
    * `run_ga`: run genetic algorithm <br>
    * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots <br>
@@ -69,13 +71,15 @@ sampleID    mutationID    cellularity    sd
   MET           2            0.982      0.089
 ```
 
+Update: a new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
+  
 ## Configuration File
 
 The analysis configuration passes the user parameter settings and analysis choices to `runSchism` master script. The information listed in this configuration file can be divided into 4 distinct blocks. 
 
 #### Path specifications
 * `working_dir`: sets the schism working directory. All input and output paths will be relative to this directory.
-* `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited [file](Tutorial#cluster-input)
+* `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited [file](Tutorial#cluster-input). If SCHISM is selected to perform the cluster analysis, the results will be stored in this path. Otherwise, this file will be a user input.
 * `mutation_raw_input`: relative path to a tab-delimited [file](Tutorial#mutation_raw_input) of mutation read counts and integer copy number values across tumor samples of a patient. This input is required when using SCHISM to estimate somatic mutation cellularity.
 * `mutation_cellularity_input`: relative path to a tab-delimited [file](Tutorial#mutation_cellularity_input) of mutation cellularity estimates and standard error across samples of a patient. This input is required when external tools are used to estimate somatic mutation cellularity.
 * `output_prefix`: SCHISM results will be stored in `working_dir` with names starting with `output_prefix`.
@@ -95,6 +99,20 @@ The analysis configuration passes the user parameter settings and analysis choic
   * `test_level`: "mutations" or "clusters". The choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (example [E2](Usage-Examples#raw-cpov)). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix (example [E1](Usage-Examples#vote-cpov)).
   * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis.
   * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
+
+#### Cluster Analysis:
+* `cluster_analysis`: choice of computational tool to cluster mutations. If set to `schism`, mutations will be clustered based their hypothesis test results, and the output will be stored in the path specified by `mutation_to_cluster_assignment`. Otherwise, the program assumes that the above path contains cluster definitions.
+
+* `clustering_method`:
+ * `algorithm`: one of `AP` (Affinity Propagation), `DBSCAN`, or `KMeans`.
+ * `min_cluster_count`: minimum number of clusters.
+ * `max_cluster_count`: maximum number of clusters.
+ * `verbose`: verbosity binary flag.
+ * `min_preference`: minimum value of preference parameter (when `algorithm` is set to `AP`)
+ * `max_preference`: maximum value of preference parameter (when `algorithm` is set to `AP`)
+ * `preference_increments`: increments in preference grid search (when `algorithm` is set to `AP`)
+ 
+
 
 #### Genetic Algorithm (GA)
 * `genetic_algorithm`:
