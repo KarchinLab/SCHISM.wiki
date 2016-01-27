@@ -149,13 +149,13 @@ The SCHISM analysis of input mutation data involves the following steps:
      * `output_prefix.HT.cpov` if `cluster_analysis` is not "schism" 
      * `output_prefix.HT.pvalues` if `store_pvalues` is set to True
 
-2.1 `cluster_mutations`: (New) Performing clustering of mutations based on their hypothesis test results.
+3. `cluster_mutations`: (New) Performing clustering of mutations based on their hypothesis test results, when no user clusters are available .
   * input:
      * `output_prefix.HT.pov` 
   * output: 
      * `mutation_to_cluster_assignment`
 
-2.2 `confirm_clusters`: (New) Validate the clustering results after review by user
+4. `confirm_clusters`: (New) Validate the clustering results after review by user. This step is only required if step 3 is run.
   * input:
      * `mutation_to_cluster_assignment`
      * `output_prefix.HT.pov` 
@@ -164,25 +164,25 @@ The SCHISM analysis of input mutation data involves the following steps:
      * `output_prefix.HT.cpov`
      * `output_prefix.cluster.cellularity`
 
-3. `plot_cpov`: Visualization of hypothesis test results
+5. `plot_cpov`: Visualization of hypothesis test results
  * input:
    * `output_prefix.HT.cpov`
  * output:
    * `output_prefix.HT.cpov.pdf`
-4. `run_ga`: Genetic Algorithm (GA) search to sample candidate tree topologies
+6. `run_ga`: Genetic Algorithm (GA) search to sample candidate tree topologies
  * input: 
      * `output_prefix.HT.cpov`
      * `output_prefix.cluster.cellularity`
  * output:
      * `output_prefix.GA.r{instanceID}.trace`
-5. `summarize_ga_results`: Merging the results from independent runs of the GA, and generating summary trace plots
+7. `summarize_ga_results`: Merging the results from independent runs of the GA, and generating summary trace plots
  * input:
      * `output_prefix.GA.r{instanceID}.trace`
  * output:
      * `output_prefix.GA.trace`
      * `output_prefix.GA.fitnessTrace.pdf`
      * `output_prefix.GA.topTreeCount.pdf`
-6. `consensus_tree`: Derivation and Visualization of the consensus tree
+8. `consensus_tree`: Derivation and Visualization of the consensus tree
  * input:
      * `output_prefix.GA.trace`
  * output:
