@@ -26,7 +26,7 @@ Arguments:
    * `prepare_for_hypothesis_test`: prepare input data for hypothesis test<br>
    * `hypothesis_test`: perform hypothesis test <br>
    * `cluster_mutations`: cluster mutations based on their hypothesis test results (optional)
-   * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above. (optional)
+   * `confirm_clusters`: generate cpov matrix, and estimate cluster cellularity values using cluster definitions generated above ([optional](#clusterupdate))
    * `plot_cpov`: visualize hypothesis test results <br>
    * `run_ga`: run genetic algorithm <br>
    * `summarize_ga_results`: gather results from independent runs of GA, generate summary plots <br>
@@ -71,7 +71,7 @@ sampleID    mutationID    cellularity    sd
   MET           2            0.982      0.089
 ```
 
-Update: A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
+Update: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
   
 ## Configuration File
 
