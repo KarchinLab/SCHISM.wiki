@@ -30,12 +30,16 @@ docker load < SCHISM-1.1.0.docker-image.tar
 Now with the docker image ready, it is convenient to generate an alias when making calls to `runSchism` runner script. Using this alias, you can run SCHISM in a docker container with minimal syntax change.
 
 ```
+# First, create a docker container from the distributed docker image. 
+
+docker run -d  --name schism_bash -i -t -v /path/to/working/dir/:/path/to/working/dir/ schism:1.1.0 bash
+
 # generate a command line alias for runSchism runner script. 
 # Substitute the /path/to/working/dir to point to the directory where 
 # run results will be stored in both instances. 
 # This is typically the same directory where the configuration file resides.
 
-dockerRunSchism="docker run -i -t -v /path/to/working/dir/:/path/to/working/dir/ schism:1.1.0 runSchism" 
+dockerRunSchism="docker exec schism_bash runSchism" 
 ```
 
 At this point, you make calls to runSchism as usual, but substitute 'runSchism' with dockerRunSchism. For instance
