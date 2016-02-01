@@ -42,18 +42,7 @@ Options:
 
 ## Input Data
 
-SCHISM analysis requires two input files. The first input is a tab-delimited file that assigns each somatic mutation to a mutation cluster<a name="cluster-input"></a>, following the format:
-```
-mutationID    clusterID
-     1              1
-     2              2
-     3              2
-     4              2
-     5              3
-     6              3
-     7              4
-```
-The second input file is determined by the choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples, the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similarly to the following example.
+SCHISM analysis requires one or two input data files. The first input file is determined by the choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples, the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similarly to the following example.
 ```
 sampleID    mutationID    referenceReads    variantReads    copyNumber
   TUM           1              120                 93             2
@@ -70,8 +59,18 @@ sampleID    mutationID    cellularity    sd
   MET           1            0.525      0.054
   MET           2            0.982      0.089
 ```
-
-****Update: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
+The second (optional) input is a tab-delimited file that assigns each somatic mutation to a mutation cluster<a name="cluster-input"></a>, following the format:
+```
+mutationID    clusterID
+     1              1
+     2              2
+     3              2
+     4              2
+     5              3
+     6              3
+     7              4
+```
+**Update**: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. 
   
 ## Configuration File
 
@@ -79,7 +78,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 
 #### Path specifications
 * `working_dir`: sets the schism working directory. All input and output paths will be relative to this directory.
-* `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited [file](Tutorial#cluster-input). If SCHISM is selected to perform the cluster analysis, the results will be stored in this path. Otherwise, this file will be a user input.
+* `mutation_to_cluster_assignment`: relative path to a mutation to cluster assignment tab-delimited file. If SCHISM is selected to perform the cluster analysis, the results will be stored in this path. Otherwise, this (Tutorial#cluster-input) will be a user input.
 * `mutation_raw_input`: relative path to a tab-delimited [file](Tutorial#mutation_raw_input) of mutation read counts and integer copy number values across tumor samples of a patient. This input is required when using SCHISM to estimate somatic mutation cellularity.
 * `mutation_cellularity_input`: relative path to a tab-delimited [file](Tutorial#mutation_cellularity_input) of mutation cellularity estimates and standard error across samples of a patient. This input is required when external tools are used to estimate somatic mutation cellularity.
 * `output_prefix`: SCHISM results will be stored in `working_dir` with names starting with `output_prefix`.
@@ -104,6 +103,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 * `cluster_analysis`: choice of computational tool to cluster mutations. If set to `schism`, mutations will be clustered based their hypothesis test results, and the output will be stored in the path specified by `mutation_to_cluster_assignment`. Otherwise, the program assumes that the above path contains cluster definitions.
 
 * `clustering_method`:
+ Example parameter sets for cluster analysis is available in SCHISM repository at data/schism.yaml .
  * `algorithm`: one of `AP` (Affinity Propagation), `DBSCAN`, or `KMeans`.
  * `min_cluster_count`: minimum number of clusters.
  * `max_cluster_count`: maximum number of clusters.
