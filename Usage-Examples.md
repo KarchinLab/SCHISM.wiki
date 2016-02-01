@@ -135,8 +135,8 @@ Please note that a single cellularity value for each cluster is available in thi
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image7.png| height = 400px]]  
 </p>
-
 In the binary heatmap above, the white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
+
 
 4. The independent runs of the GA can be performed in sequence or parallel. The serial mode which is most convenient for most users, and can efficiently handle trees with relatively few nodes (<9) can be initiated by: 
    ```
