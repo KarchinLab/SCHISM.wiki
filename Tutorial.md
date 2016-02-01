@@ -70,7 +70,7 @@ mutationID    clusterID
      6              3
      7              4
 ```
-**Update**: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. 
+**Update**: <a name="clusterupdate"></a> A new clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. 
   
 ## Configuration File
 
