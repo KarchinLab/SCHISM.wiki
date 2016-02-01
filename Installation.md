@@ -27,7 +27,7 @@ gunzip SCHISM-1.1.0.docker-image.tar.gz
 # load the image in docker image list. This step may take a minute.
 docker load < SCHISM-1.1.0.docker-image.tar
 ```
-Now with the docker image ready, it is convenient to generate an alias when making calls to `runSchism` runner script. Using this alias, you can run SCHISM in a docker container with minimal syntax change.
+Now with the docker image ready, it is convenient to generate an alias when making calls to `runSchism` runner script. Using this alias, you can run SCHISM in a docker container with minimal syntax change. From the command line, 
 
 ```
 # First, create a docker container from the distributed docker image. 
