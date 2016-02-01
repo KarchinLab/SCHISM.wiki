@@ -42,7 +42,7 @@ Options:
 
 ## Input Data
 
-SCHISM analysis requires one or two input data files. The first input file is determined by the choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples, the second input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similarly to the following example.
+SCHISM analysis requires one or two input data files. The first input file is determined by the choice of the computational tool to estimate mutation cellularity.<a name="mutation_raw_input"></a> If the user wishes to use SCHISM to estimate cellularity of somatic mutations in tumor samples, the first input will be a tab-delimited table listing somatic mutation allele specific read counts and integer copy number value formatted similarly to the following example.
 ```
 sampleID    mutationID    referenceReads    variantReads    copyNumber
   TUM           1              120                 93             2
