@@ -71,7 +71,7 @@ sampleID    mutationID    cellularity    sd
   MET           2            0.982      0.089
 ```
 
-Update: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
+****Update: <a name="clusterupdate"></a> A new experimental clustering module has been added to SCHISM (starting at 1.1.0). To enable clustering of mutations by SCHISM, please see the relevant section under configuration file. In case SCHISM is selected to perform the cluster analysis, the first file above will not be used as an input.
   
 ## Configuration File
 
