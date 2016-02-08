@@ -100,7 +100,7 @@ The analysis configuration passes the user parameter settings and analysis choic
   * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
 
 #### Cluster Analysis:
-* `cluster_analysis`: choice of computational tool to cluster mutations. If set to `schism`, mutations will be clustered based their hypothesis test results, and the output will be stored in the path specified by `mutation_to_cluster_assignment`. Otherwise, the program assumes that the above path contains cluster definitions.
+* `cluster_analysis`: choice of computational tool to cluster mutations. If set to `schism`, mutations will be clustered based their hypothesis test results, and the output will be stored in the path specified by `mutation_to_cluster_assignment`. Otherwise, the program assumes that the above path contains cluster definitions. If set to `schism`, the `test_level` parameter in hypothesis test block should be set to "mutations".
 
 * `clustering_method`:
  Example parameter sets for cluster analysis is available in SCHISM repository at data/schism.yaml .
