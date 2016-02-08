@@ -95,7 +95,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 
 #### Hypothesis Test
 * `hypothesis_test`:
-  * `test_level`: "mutations" or "clusters". The choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (example [E2](Usage-Examples#raw-cpov)). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix (example [E1](Usage-Examples#vote-cpov)).
+  * `test_level`: "mutations" or "clusters". The choice of this parameter determines whether hypothesis test is performed on pairs of mutations or mutation clusters. Hypothesis test on pairs of mutation clusters directly results in _CPOV_ matrix (example [E2](Usage-Examples#raw-cpov)). Hypothesis test on pairs of mutations needs to be followed by a vote aggregation step to derive the _CPOV_ matrix (example [E1](Usage-Examples#vote-cpov)). Please note that if SCHISM is asked to cluster mutations (`cluster_analysis: schism`), this parameter should be set to "mutations".
   * `significance_level`: fractional value in [0,1], the significance level (alpha) used to reject the null hypothesis.
   * `store_pvalues`: binary flag indicating whether hypothesis test p-values should be stored.
 
