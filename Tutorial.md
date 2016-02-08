@@ -149,7 +149,8 @@ The SCHISM analysis of input mutation data involves the following steps:
      * `output_prefix.HT.cpov` if `cluster_analysis` is not "schism" 
      * `output_prefix.HT.pvalues` if `store_pvalues` is set to True
 
-3. `cluster_mutations`: (New) Performing clustering of mutations based on their hypothesis test results, when no user clusters are available .
+3. `cluster_mutations`: (New) Performing clustering of mutations based on their hypothesis test results, when no user clusters are available. SCHISM can apply three different clustering methods to the input data. It is recommended that the user attempts a few different methods, and picks the most reasonable results by comparison  of provided Silhouette Coefficients or manual inspection.
+  
   * input:
      * `output_prefix.HT.pov` 
   * output: 
