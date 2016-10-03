@@ -59,6 +59,9 @@ sampleID    mutationID    cellularity    sd
   MET           1            0.525      0.054
   MET           2            0.982      0.089
 ```
+
+Please note that SCHISM requires cellularity/read count data for all mutations in all samples. For cases where the mutation is absent in a sample, it uses the reference and alternate (small or zero) read counts to estimate the confidence interval of cellularity of mutation in the sample.
+
 The second (optional) input is a tab-delimited file that assigns each somatic mutation to a mutation cluster<a name="cluster-input"></a>, following the format:
 ```
 mutationID    clusterID
