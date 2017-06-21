@@ -50,7 +50,7 @@ sampleID    mutationID    referenceReads    variantReads    copyNumber
   MET           1              139                 64             1
   MET           2              132                 77             2
 ```
-** Update ** Starting from SCHISM-1.1.3, the user can include an additional column listing the multiplicity of each mutation. This variable reflects the number of mutated copies present in cancer cells. If mutation multiplicity is specified in the input, the program can extend cellularity estimation step to mutations in aneuploid regions of the genome.
+**Update** Starting from SCHISM-1.1.3, the user can include an additional column listing the multiplicity of each mutation. This variable reflects the number of mutated copies present in cancer cells. If mutation multiplicity is specified in the input, the program can extend cellularity estimation step to mutations in aneuploid regions of the genome.
 
 <a name="mutation_cellularity_input"></a> On the other hand, if other computational tools were used to estimate the cellularity of somatic mutations, this input will be a tab-delimited list of the estimated value and standard error of cellularity for each somatic mutation in each tumor sample; e.g.
 
