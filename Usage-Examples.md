@@ -17,10 +17,13 @@ In this simulated example, we make the assumption that all somatic mutations are
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image1.png]]  
 </p>
+
 The data corresponding to this example can be found in SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it run all SCHISM analysis steps in order, by calling:
+
 ```
 runSchism analyze --config E1.yaml
 ```
+
 The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.yaml`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
 
 First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` file is listed below:
@@ -40,6 +43,7 @@ In cases where the hypothesis test level is set to `mutations`, the heatmap will
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image2.png| height = 400px]]  
 </p>
+
 In this example, 10 independent runs of genetic algorithm (GA), each with 50 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
 
 ```
