@@ -51,7 +51,7 @@ $dockerRunSchism analyze -c /path/to/working/dir/experiment.yaml
 will be the equivalent of `runSchism analyze -c /path/to/working/dir/experiment.yaml`, run inside a container.
 
 
-###System-Wide Installation
+### System-Wide Installation
 
 You can install SCHISM by making the call below from your system's command line.
 
