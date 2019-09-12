@@ -1,3 +1,9 @@
+### NEW Easier SCHISM Installation in a Conda Environment 
+
+Follow the link:
+https://github.com/KarchinLab/SCHISM/tree/dev/conda
+
+
 ### Getting SCHISM
 
 You can download the installation bundle corresponding to the most recent stable release of SCHISM from 
@@ -11,12 +17,6 @@ Usage example files are available at:
 
   * [Example 1](http://karchinlab.org/apps/schism/examples/E1.tar.gz) <br>
   * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
-
-
-### NEW Easier SCHISM Installation in a Conda Environment 
-
-Follow the link:
-https://github.com/KarchinLab/SCHISM/tree/dev/conda
 
 ### Running SCHISM from a Docker Image
 
