@@ -13,9 +13,9 @@ Usage example files are available at:
   * [Example 2](http://karchinlab.org/apps/schism/examples/E2.tar.gz)
 
 
-### NEW SCHISM Installation in a Conda Environment 
+### NEW Easier SCHISM Installation in a Conda Environment 
 
-Follow the link below:
+Follow the link:
 https://github.com/KarchinLab/SCHISM/tree/dev/conda
 
 ### Running SCHISM from a Docker Image
