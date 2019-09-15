@@ -20,7 +20,7 @@ Usage example files are available at:
 
 ### Running SCHISM from a Docker Image
 
-Under certain circumstances, Mac or windows users may find it more convenient to run SCHISM inside a docker container. A docker image of an ubuntu environment with SCHISM installed is made available with every package release. 
+Under certain circumstances, Mac or Windows users may find it more convenient to run SCHISM inside a docker container. A docker image of an ubuntu environment with SCHISM installed is made available with every package release. 
 
 
 To run SCHISM from a docker container, please make sure that you have [Docker-Toolbox](https://www.docker.com/docker-toolbox) installed on your machine. Next, initiate a docker quickstart terminal.
@@ -30,7 +30,7 @@ Please download the desired SCHISM docker image from [here](http://karchinlab.or
 ```
 # decompress the docker image
 gunzip SCHISM-1.1.0.docker-image.tar.gz
-# load the image in docker image list. This step may take a minute.
+# load the image in the docker image list. This step may take a minute.
 docker load < SCHISM-1.1.0.docker-image.tar
 ```
 Now with the docker image ready, it is convenient to generate an alias when making calls to `runSchism` runner script. Using this alias, you can run SCHISM in a docker container with minimal syntax change. From the command line, 
@@ -65,7 +65,7 @@ You can install SCHISM by making the call below from your system's command line.
 pip install SCHISM-1.1.0.tar.gz
 ```
 
-Please note  that if you download the bundle from github release page (as opposed to karchinlab website), you need to run the following step before the `pip install` step above.
+Please note that if you download the bundle from Github release page (as opposed to karchinlab website), you need to run the following step before the `pip install` step above.
 
 ```
 # make source distribution
@@ -80,7 +80,7 @@ python -c "import SCHISM; print SCHISM.__version__"
 ```
 from your command line. The above command should print out the SCHISM version you have installed.
 
-The `runSchism` master script should be available on your system path. You can verify this by calling:
+The `runSchism` master script should be available on your system path. You can verify this by running:
 ```
 which runSchism
 runSchism --help
@@ -88,7 +88,7 @@ runSchism --help
 Finally, a template SCHISM configuration file is included in installation tar ball uder `/data`.
 
 ### Local Usage
-Decompress the installation bundle in a desired destination directory. Make sure that destination directory is present on your system's `PATH`. Then, you can call 
+Decompress the installation bundle in the desired destination directory. Make sure that the destination directory is present on your system's `PATH`. Then, you can call 
 ```
 runSchism --help
 ```
@@ -96,7 +96,7 @@ Alternatively, SCHISM can be installed in user home directory, where system-wide
 ```
 pip install --user dist/SCHISM-1.1.0.tar.gz
 ```
-As mentioned above, a template SCHISM configuration file is included in installation bundle uder `/data`.
+As mentioned above, a template SCHISM configuration file is included in the installation bundle under `/data`.
 
 ### Dependencies
 * numpy >= 1.7.1
