@@ -11,14 +11,14 @@ If you decide to make direct calls, change the `working_dir` parameter in the ex
 
 ## Sequential Mode
 
-The following example illustrates the usage of `runSchism` master script in sequential mode. The input data for this example were generated from a simulated subclonal phylogenetic tree which 7 mutations clusters. Cellularity values were generated for three simulated samples. 
+The following example illustrates the usage of `runSchism` master script in sequential mode. The input data for this example were generated from a simulated subclonal phylogenetic tree with 7 mutations clusters. Cellularity values were generated for three simulated samples. 
 
-In this simulated example, we make the assumption that all somatic mutations are assumed to have a coverage depth of 500X and the simulated tumor samples have purity of 50% (50% normal cell contamination is present). The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in three simulated biopsy samples S1-3.
+In this simulated example, we assume that all somatic mutations are assumed to have a coverage depth of 500X and the simulated tumor samples have a purity of 50% (50% normal cell contamination is present). The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in three simulated biopsy samples S1-3.
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image1.png]]  
 </p>
 
-The data corresponding to this example can be found in SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it run all SCHISM analysis steps in order, by calling:
+The data corresponding to this example can be found in the SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it to run all SCHISM analysis steps in order, by calling:
 
 ```
 runSchism analyze --config E1.yaml
@@ -26,7 +26,7 @@ runSchism analyze --config E1.yaml
 
 The SCHISM analysis proceeds as follows. As indicated in the configuration file `E1.yaml`, the inputs to this example of SCHISM analysis are `E1.mutationReadsCNA.tsv` and `E1.mutation-to-cluster.tsv`.
 
-First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` file is listed below:
+First, the cellularity of each somatic mutation will be inferred in each biopsy sample using read counts and copy number values listed in `E1.mutationReadsCNA.tsv` and stored in `E1.mutation.cellularity`. Also, an estimate of cellularity for each mutation cluster is calculated using `E1.mutation-to-cluster.tsv` and stored in `E1.cluster.cellularity`. The top 5 rows of `E1.mutation.cellularity` the file is listed below:
 ```
 sampleID        mutationID      cellularity     sd
   S1                0             1.0000      0.0789
@@ -36,7 +36,7 @@ sampleID        mutationID      cellularity     sd
 ```
 Please note that SCHISM requires cellularity/read count data for all mutations in all samples. For cases where the mutation is absent in a sample, it uses the reference and alternate (small or zero) read counts to estimate the confidence interval of cellularity of mutation in the sample. 
 
-Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two cluster are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters, and is visualized as a heatmap in `E1.HT.cpov.pdf`. 
+Next, SCHISM hypothesis will be applied to each pair of mutations and the p-value and test results will be stored in `E1.HT.pvalues` and `E1.HT.pov`. For each pair of mutation clusters, the test results from all pairs of mutations from the two clusters are aggregated as votes, and the result is stored in `E1.HT.cpov`. The CPOV table contains the topology cost associated with lineage relationships between each pair of mutation clusters and is visualized as a heatmap in `E1.HT.cpov.pdf`. 
 
 In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, the resulting `output_prefix.HT.cpov.pdf` will be a binary heatmap where white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
 <a name="vote-cpov"></a>
@@ -44,7 +44,7 @@ In cases where the hypothesis test level is set to `mutations`, the heatmap will
 [[http://karchinlab.org/apps/schism/github/Image2.png| height = 400px]]  
 </p>
 
-In this example, 10 independent runs of genetic algorithm (GA), each with 50 generations and 100 tree topologies in each generation are performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. The each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in genetic algorithm, and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second block from `E1.GA.r1.trace`.
+In this example, 10 independent runs of genetic algorithm (GA), each with 50 generations and 100 tree topologies in each generation is performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. Each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in the genetic algorithm and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second blocks from `E1.GA.r1.trace`.
 
 ```
 
@@ -84,7 +84,7 @@ The consensus tree file shown here lists the union of directed edges present acr
 
 ## Step-Through Mode
 
-This operational mode for `runSchism` script is intended for more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree which 15 mutations clusters. Cellularity values were generated for seven simulated samples. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7.
+This operational mode for `runSchism` script is intended for the more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree with 15 mutations clusters. Cellularity values were generated for seven simulated samples. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7.
 
 <p align="center">
 [[http://karchinlab.org/apps/schism/github/Image6.png| height = 400px]]  
@@ -111,7 +111,7 @@ mutationID clusterID
       3         3
       4         4
 ```
-Please note that a single cellularity value for each cluster is available in this example, and thus there is a one-to-one mapping between entries in the two files above. Also, since no vote aggregation among members of a mutation cluster is necessary, the `test_level` parameter in hypothesis test block from the configuration file is set to `clusters`.
+Please note that a single cellularity value for each cluster is available in this example, and thus there is a one-to-one mapping between entries in the two files above. Also, since no vote aggregation among members of a mutation cluster is necessary, the `test_level` parameter in the hypothesis test block from the configuration file is set to `clusters`.
 
 1. The analysis begins by preparing the input `E2.cluster.cellularity` for the SCHISM hypothesis test : 
 
@@ -130,7 +130,7 @@ Please note that a single cellularity value for each cluster is available in thi
    <mutationID1>    <mutationID2>    <cost>
    ```
 
-   where the cost determines the topology cost assessed by the genetic algorithm (GA), associated with an arrangement where `mutationID1` is ancestral to `mutationID2` in a given phylogenetic tree; i.e. `mutationID1` is in the same lineage as and precedes `mutationID2`. While the contents of this file by default reflect the outcome of SCHISM hypothesis test, the cost values can be modulated using additional knowledge of tumor biology (e.g. synthetic lethal interactions) when available to inform prioritization of tree topologies.
+   where the cost determines the topology cost assessed by the genetic algorithm (GA), associated with an arrangement where `mutationID1` is ancestral to `mutationID2` in a given phylogenetic tree; i.e. `mutationID1` is in the same lineage as and precedes `mutationID2`. While the contents of this file by default reflect the outcome of the SCHISM hypothesis test, the cost values can be modulated using additional knowledge of tumor biology (e.g. synthetic lethal interactions) when available to inform prioritization of tree topologies.
 
 3. (optional) A heatmap of the hypothesis test results stored in `E2.HT.cpov` can be generated by:
 
