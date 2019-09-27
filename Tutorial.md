@@ -89,7 +89,7 @@ The analysis configuration passes the user parameter settings and analysis choic
 * `output_prefix`: SCHISM results will be stored in `working_dir` with names starting with `output_prefix`.
 
 #### Mutation Cellularity Estimation
-* `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to "schism", the file indicated by `mutation_raw_input` will be used to estimate cellularities. Otherwise, SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
+* `cellularity_estimation`: choice of computational tool to estimate mutation cellularities. If equal to "schism", the file indicated by `mutation_raw_input` will be used to estimate cellularities. If equal to "other", SCHISM expects mutation cellularities and standard errors available in `mutation_cellularity_input` 
 
 * `cellularity estimator`: relevant where SCHISM is used for cellularity estimation.
   *  `coverage_threshold`: integer value indicating the minimum coverage depth required to estimate cellularity. Mutations with coverage below this will be assigned missing cellularity value.
