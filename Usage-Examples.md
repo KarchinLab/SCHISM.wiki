@@ -2,8 +2,8 @@ This page covers two usage examples corresponding to the two operational modes o
 
 The input files, along with example outputs are available at:
 
-* Sequential Mode ([E1](https://karchinlab.org/apps/schism/examples/E1.tar.gz))
-* Step-Through Mode ([E2](https://karchinlab.org/apps/schism/examples/E2.tar.gz))
+* Sequential Mode ([E1](https://karchinlab.org/datasets/E1.tar.gz))
+* Step-Through Mode ([E2](https://karchinlab.org/datasets/E2.tar.gz))
 
 Please download and decompress the tar balls above in your path of choice. Each example directory includes a wrapper shell script, including all analysis steps described below. You can either use the provided wrapper scripts or make direct calls to `runSchism`. 
 
@@ -15,7 +15,7 @@ The following example illustrates the usage of `runSchism` master script in sequ
 
 In this simulated example, we assume that all somatic mutations are assumed to have a coverage depth of 500X and the simulated tumor samples have a purity of 50% (50% normal cell contamination is present). The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in three simulated biopsy samples S1-3.
 <p align="center">
-[[https://karchinlab.org/apps/schism/github/Image1.png]]  
+[[Image1.png]]  
 </p>
 
 The data corresponding to this example can be found in the SCHISM package at `data/example1/`. Here, we will use `runSchism` master script in sequential mode and allow it to run all SCHISM analysis steps in order, by calling:
@@ -41,7 +41,7 @@ Next, SCHISM hypothesis will be applied to each pair of mutations and the p-valu
 In cases where the hypothesis test level is set to `mutations`, the heatmap will be labeled with the result of vote aggregation in each mutation cluster. Otherwise, the resulting `output_prefix.HT.cpov.pdf` will be a binary heatmap where white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
 <a name="vote-cpov"></a>
 <p align="center">
-[[https://karchinlab.org/apps/schism/github/Image2.png| height = 400px]]  
+[[Image2.png| height = 400px]]  
 </p>
 
 In this example, 10 independent runs of genetic algorithm (GA), each with 50 generations and 100 tree topologies in each generation is performed in sequence. The summary statistics and characteristics from each GA run will be stored in `E1.GA.r{runID}.trace`. Each run trace file is comprised of two major blocks. The first block lists summary statistics such as median/maximum of generation/population fitness values at the end of each generation in the genetic algorithm and could be used to assess genetic algorithm performance. The second block covers the population of tree topologies sampled by the genetic algorithm and lists the topology cost, mass cost, and fitness value associated with each tree topology, along with the list of GA generations it appeared in. The table below shows the first few lines of the first and second blocks from `E1.GA.r1.trace`.
@@ -65,8 +65,8 @@ Topology            MassCost TopologyCost  Cost   Fitness appearances(generation
 ((3,4)1,(2,6)5)0      0.0746    0.0       0.0746  0.68847  12:1,17:1,18:2,19:1,...
 ```
 After completion of all runs, the trace files from independent runs are combined to generate `E1.GA.trace` which  contains a list of all tree topologies sampled across all runs, sorted by their fitness values. Next, two summary panel plots reporting the maximum population fitness and the number of trees with maximum fitness after each generation are created.
-![](http://karchinlab.org/apps/schism/github/Image3.png)
-![](http://karchinlab.org/apps/schism/github/Image4.png)
+![](Image3.png)
+![](Image4.png)
 Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all tree topologies sharing the maximum fitness value sampled is generated, and visualized.
 ```
 #parent child   frequency   label
@@ -78,7 +78,7 @@ Finally from the overall GA trace file `E1.GA.trace`, the consensus tree of all 
 5         6        1.0       1/1
 ```
 <p align="center">
-[[http://karchinlab.org/apps/schism/github/Image5.png| height = 400px]]  
+[[Image5.png| height = 400px]]  
 </p>
 The consensus tree file shown here lists the union of directed edges present across all maximum fitness trees, along with the fraction of maximum fitness trees sharing each edge.
 
@@ -87,7 +87,7 @@ The consensus tree file shown here lists the union of directed edges present acr
 This operational mode for `runSchism` script is intended for the more advanced user and allows execution of a selected subset of SCHISM analysis steps, as well as parallel computing. The input data for this example were generated from a simulated subclonal phylogenetic tree with 15 mutations clusters. Cellularity values were generated for seven simulated samples. The figure below depicts the tree topology used as the basis of simulation, along with mutation cluster cellularity values in seven simulated biopsy samples S1-7.
 
 <p align="center">
-[[http://karchinlab.org/apps/schism/github/Image6.png| height = 400px]]  
+[[Image6.png| height = 400px]]  
 </p>
 
 The data corresponding to this example can be found in SCHISM bundle at `data/example2/`, and the input files corresponding to this analysis are `E2.clusterEstimates.tsv` and `E2.mutation-to-cluster.tsv`. The first few lines of these input files are listed here.
@@ -139,7 +139,7 @@ Please note that a single cellularity value for each cluster is available in thi
    ```
 <a name="raw-cpov"></a>
 <p align="center">
-[[http://karchinlab.org/apps/schism/github/Image7.png| height = 400px]]  
+[[Image7.png| height = 400px]]  
 </p>
 In the binary heatmap above, the white and purple squares represent rejection of the null hypothesis and lack thereof respectively.
 
@@ -159,10 +159,10 @@ In the binary heatmap above, the white and purple squares represent rejection of
    runSchism summarize_ga_results -c E2.yaml
    ```
 <p align="center">
-[[https://karchinlab.org/apps/schism/github/Image8.png| height = 400px]]  
+[[Image8.png| height = 400px]]  
 </p>
 <p align="center">
-[[https://karchinlab.org/apps/schism/github/Image9.png| height = 400px]]  
+[[Image9.png| height = 400px]]  
 </p>
 
 6. The consensus of the maximum fitness trees sampled across all runs of GA, along with a graphical representation can be generated by:
@@ -171,5 +171,5 @@ In the binary heatmap above, the white and purple squares represent rejection of
    runSchism consensus_tree -c E2.yaml
    ```
 <p align="center">
-[[https://karchinlab.org/apps/schism/github/Image10.png| height = 400px]]  
+[[Image10.png| height = 400px]]  
 </p>
