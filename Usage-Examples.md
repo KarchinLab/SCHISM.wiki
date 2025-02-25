@@ -121,7 +121,7 @@ Please note that a single cellularity value for each cluster is available in thi
 2. The hypothesis can be performed by:
 
    ```
-   runSchsim hypothesis_test -c E2.yaml
+   runSchism hypothesis_test -c E2.yaml
    ```
 
    This steps generate the CPOV output `E2.HT.cpov`. Each line in the tab-delimited file `E2.HT.cpov` is formatted as:
